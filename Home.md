@@ -15,7 +15,7 @@ software and makes no compliance, conformance or performance guarantees.
 |---|---|
 | M0 feasibility & engineering foundations (AW-001…AW-006) | **Complete** |
 | v0.1.0 MVP vertical slice (AW-007…AW-015) | **Complete** — three-process workflow, guarded executor, private summary, denial paths, E2E |
-| v0.2.0 reliability & observability (AW-016…AW-020) | **Partial** — bounded queues/dedupe, heartbeat/restart, IPC benchmark baseline, offline path, hash-chained audit |
+| v0.2.0 reliability & observability (AW-016…AW-020) | **Implemented for the tested scope** — bounded queues/dedupe + RPC retries, hang/kill/broker-disconnect fault injection, heartbeat/restart, IPC benchmark baseline, offline mode + provider health, rotating/retained hash-chained audit with cross-restart continuation. Windows reference benchmarks and OS-level blocked-egress capture remain |
 | v0.3.0 bounded FDC3 (AW-021…AW-024) | **Partial / in progress** — bounded `fdc3.instrument` subset only; no conformance claim |
 | v0.4.0…v1.0.0 | **Not started** |
 

@@ -9,7 +9,7 @@
 
 ```bash
 dotnet build AetherWorkspace.slnx -c Release   # warnings are errors
-dotnet test  AetherWorkspace.slnx -c Release   # 316+ tests incl. multi-process E2E
+dotnet test  AetherWorkspace.slnx -c Release   # 333 tests incl. multi-process E2E and fault injection
 ./scripts/demo.sh                              # reference workflow demo (Linux/headless)
 ./scripts/verify.sh                            # build + tests + demo
 pwsh ./scripts/demo.ps1                        # Windows named-pipe demo
