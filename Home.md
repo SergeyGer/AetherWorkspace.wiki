@@ -9,6 +9,9 @@ local IPC (gRPC over Windows named pipes, Unix domain sockets on Linux dev/CI).
 All data in the repository and demos is **synthetic**. This project is not production
 software and makes no compliance, conformance or performance guarantees.
 
+**CI status:** green on Linux and Windows — build, 333 tests, headless reference demo and
+Windows named-pipe demo ([CI runs](https://github.com/SergeyGer/AetherWorkspace/actions/workflows/ci.yml)).
+
 ## Current status
 
 | Area | Status |
