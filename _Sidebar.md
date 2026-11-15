@@ -4,6 +4,7 @@
 - [Roadmap](Roadmap)
 - [Architecture](Architecture)
 - [Development Guide](Development-Guide)
+- [Testing Strategy – Windows 11](Testing-Strategy-Windows11)
 - [Release Criteria](Release-Criteria)
 - [Decision Log](Decision-Log)
 
