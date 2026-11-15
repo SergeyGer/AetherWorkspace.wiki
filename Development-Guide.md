@@ -9,7 +9,7 @@
 
 ```bash
 dotnet build AetherWorkspace.slnx -c Release   # warnings are errors
-dotnet test  AetherWorkspace.slnx -c Release   # 333 tests incl. multi-process E2E and fault injection
+dotnet test  AetherWorkspace.slnx -c Release   # 354 tests incl. multi-process E2E, fault injection and FDC3 contracts
 ./scripts/demo.sh                              # reference workflow demo (Linux/headless)
 ./scripts/verify.sh                            # build + tests + demo
 pwsh ./scripts/demo.ps1                        # Windows named-pipe demo
@@ -36,3 +36,15 @@ failure and authorization-denied test coverage where applicable.
 - Windows named pipes and WPF paths are compile-verified on non-Windows agents; the Windows CI job runs build/tests/demo.
 - Headless sample processes + Unix domain sockets are the deterministic CI/E2E substitute.
 - Local cloud model adapters are optional and disabled by default; provider use requires explicit consent and an allowed classification.
+
+## Windows WPF UI automation
+
+`tests/Aether.Shell.UiTests` (FlaUI/UIA3) is built and executed only by the dedicated
+`Windows WPF UI automation (FlaUI)` CI job (it is intentionally not part of
+`AetherWorkspace.slnx`). Locally on Windows:
+
+```powershell
+dotnet build AetherWorkspace.slnx -c Release
+dotnet build tests/Aether.Shell.UiTests/Aether.Shell.UiTests.csproj -c Release
+dotnet test  tests/Aether.Shell.UiTests/Aether.Shell.UiTests.csproj -c Release --no-build
+```
