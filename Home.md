@@ -24,10 +24,10 @@ or performance guarantees. Detailed status, evidence and technical reference liv
 
 ## Current state
 
-- **Released:** v0.1.0 … **v0.6.0** (v0.5.0 = durable layouts/Live Inspector/diagnostics,
+- **Released:** v0.1.0 … **v1.0.1** (v1.0.0 reproducible reference release; v1.0.1 corrective: Windows desktop bundle, evidence governance, docs) (v0.5.0 = durable layouts/Live Inspector/diagnostics,
   v0.6.0 = review-only developer contract studio).
-- **In progress:** **v1.0.0** — reproducible release verification (AW-036 done), final public
-  documentation/narrated demo and the final R1 acceptance gate.
+- **Current:** v1.0.1 corrective release published; post-v1.0 findings dispositioned in the
+  repository gap-assessment response (planned improvements beyond v1.0.x are documented, not claimed).
 - **Quality gates:** required Linux + Windows + WPF-UI CI checks, branch protection, and a physical
   Windows 11 reference-desktop lane. Current physical release-run evidence: **491 passed / 0 failed**.
 - **Docking:** AW-030 not planned (no go decision); top-level window arrangement remains supported.
