@@ -50,6 +50,16 @@ approved commit `e7007afa86c12312919e5a893dbb64d91b696a19` (v0.4.0):
 - v0.4.1 fixed TRX evidence aggregation for solution runs (per-project TRX; expected totals
   445 portable + 2 windows-ui + 2 desktop-e2e = 449).
 
+## WT-05 physical evidence (2026-11-16)
+
+Dual-monitor `release-full` on the reference laptop (approved commit `491d4c2`): **PASS**,
+**484/484 passed** — portable=476, windows-ui=2, desktop-e2e=2, **layout05=4**. Displays:
+`\\.\DISPLAY1` 1920×1200 primary + `\\.\DISPLAY2` 3440×1440 (Extend mode), 100% DPI.
+The layout suite verified single-monitor save/restore bounds, save→arrange→restore without
+offscreen windows, two-monitor restore to the saved secondary display, missing-monitor primary
+fallback, and corrupt-layout denial. Sanitized summary:
+[evidence/2026-11-16-windows11-wt05-layout](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-16-windows11-wt05-layout.md).
+
 ## Docs
 
 - [Windows 11 reference strategy](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/windows11-reference.md)
