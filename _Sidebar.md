@@ -1,12 +1,16 @@
 ## AetherWorkspace
 
 - [Home](Home)
+- [Project status](Project-Status)
 - [Roadmap](Roadmap)
 - [Architecture](Architecture)
-- [Development Guide](Development-Guide)
-- [Testing Strategy – Windows 11](Testing-Strategy-Windows11)
-- [Release Criteria](Release-Criteria)
-- [Decision Log](Decision-Log)
+- [Repository layout](Repository-Layout)
+- [Decision log](Decision-Log)
+- [Development guide](Development-Guide)
+- [Testing strategy – Windows 11](Testing-Strategy-Windows11)
+- [Release criteria](Release-Criteria)
+- [Known limitations](Known-Limitations)
+- [Narrated demo](Narrated-Demo)
 
 ### Repository
 - [README](https://github.com/SergeyGer/AetherWorkspace/blob/main/README.md)

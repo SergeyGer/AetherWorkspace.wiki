@@ -1,0 +1,39 @@
+# Project status and evidence
+
+Authoritative, versioned status for AetherWorkspace. Detailed automated evidence lives in the
+repository tests/scripts; physical-desktop evidence is summarized in the
+[Windows 11 testing strategy](Testing-Strategy-Windows11).
+
+## Milestones
+
+| Milestone | Status | Evidence |
+|---|---|---|
+| M0 feasibility & foundations (AW-001…AW-006) | **Complete** | Solution/CI skeleton, versioned Protobuf + JSON contracts, local transport prototype, deny-by-default policy, threat model/ADRs, benchmark harness |
+| v0.1.0 MVP (AW-007…AW-015) | **Complete** | One automated three-process synthetic workflow (launch/publish/arrange/summarize), authenticated sessions and capability checks, deterministic guarded executor, private local summary, denial and cloud-denial paths, 100-entry unsafe-plan corpus |
+| v0.2 reliability (AW-016…AW-020) | **Implemented for the tested scope** | bounded queues/FIFO/dedup + idempotent RPC retries, hang/kill/broker-disconnect fault injection, heartbeat + bounded restart, IPC benchmark baseline, offline mode with provider health, rotating/retained hash-chained audit |
+| v0.3 bounded FDC3 (AW-021…AW-024) | **Implemented for the declared subset** | `fdc3.instrument` + `fdc3.organization` contexts on `default` channel, provenance, bounded intents (`ViewInstrument`/`ViewAnalysis`/`ViewChart`), app-directory subset, official FDC3 3.0 JSON-Schema validation + deviation register, DACP interop with FINOS Sail (5/5 checks). No conformance claim |
+| v0.4 privacy, model routing, evidence (AW-025…AW-029) | **Complete** | classifier escalation, session token vault, capability-based model router/eval, OpenAI/Gemini/local provider smokes, Windows 11 R1 test infrastructure and physical `release-full` evidence |
+| v0.5 durable layouts, Inspector, diagnostics (AW-031…AW-033) | **Released (v0.5.0)** | strict workspace-layout model/planner + atomic store, Save/Restore RPC with capabilities/audit, Windows display topology (device/work-area/DPI), WT-05 layout suite (`layout05`) in CI + reference orchestrator; physical dual-monitor run PASS (484/484 at that increment, later 491/491 release run); WPF Live Inspector timeline; sanitized local diagnostics export (no telemetry) |
+| v0.6 contract studio (AW-034…AW-035) | **Released (v0.6.0)** | review-only bounded draft generators (registry/proto/schema), untrusted staging envelopes, CLI generate/review/apply `--confirm`, validation gate with breaking-change classification + forbidden paths; contracts suite 63/63; Windows CLI smoke |
+| v1.0 reproducible release (AW-036…AW-038) | **In progress** | AW-036 release-verification script + reproducibility guide (verified v0.6.0 assets: VERIFY PASS, SPDX-2.2, 64 packages); final documentation/narrated demo and acceptance gate pending |
+| AW-030 owned-window docking | **Not planned** | no go decision from the feasibility spike; top-level arrangement remains the supported path |
+
+## Quality gates
+
+- **Required CI checks:** Linux build/tests/headless demo; Windows build/tests/named-pipe demo; Windows WPF UI automation (FlaUI). Branch protection requires a PR, those checks and no force-push.
+- **Local reference-desktop lane (R1):** physical Windows 11 laptop runs `release-full`/`daily-smoke` profiles with an approved 40-hex SHA and deterministic per-project TRX counters.
+- **Evidence rules:** no machine/user names or screenshots in the repository; raw logs stay local and are sanitized into `docs/testing/evidence/`.
+- **Test totals (current):** portable suite grows with each feature; see repository test output and release notes for the versioned counters. v0.5.0 physical release run: **491 passed / 0 failed**.
+
+## Releases
+
+Tags `v0.1.0` … `v0.6.0` publish portable binaries, source snapshot, SPDX SBOM and
+`SHA256SUMS`; verify with [Verify-Release.ps1](../tools/release/Verify-Release.ps1) as
+described in the reproducibility guide. Release notes summarize scope, evidence and known
+boundaries. The latest desktop-milestone evidence remains the v0.5.0 dual-monitor run.
+
+## Links
+
+- [Implementation status (repository mapping)](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/IMPLEMENTATION_STATUS.md)
+- [Windows 11 testing strategy](Testing-Strategy-Windows11)
+- [Repository layout](Repository-Layout) · [Known limitations](Known-Limitations)

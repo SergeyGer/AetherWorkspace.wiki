@@ -1,46 +1,40 @@
 # AetherWorkspace Wiki
 
-AetherWorkspace is an independent, vendor-neutral **reference implementation** of a
-local-only desktop interoperability workspace: a policy-aware AI planner proposes a
-versioned `ActionPlan`, a deterministic executor validates/authorizes every step, and a
-local broker drives three independent synthetic desktop applications over authenticated
-local IPC (gRPC over Windows named pipes, Unix domain sockets on Linux dev/CI).
+AetherWorkspace is an independent, vendor-neutral **reference implementation** of a local-only
+desktop interoperability workspace: a policy-aware AI planner proposes a versioned `ActionPlan`,
+a deterministic executor validates/authorizes every step, and a local broker drives independent
+synthetic desktop applications over authenticated local IPC (gRPC over Windows named pipes,
+Unix domain sockets on Linux dev/CI).
 
-All data in the repository and demos is **synthetic**. This project is not production
-software and makes no compliance, conformance or performance guarantees.
+All data is **synthetic**. This is not production software and makes no compliance, conformance
+or performance guarantees. Detailed status, evidence and technical reference live here; the
+[README](https://github.com/SergeyGer/AetherWorkspace/blob/main/README.md) stays intentionally brief.
 
-**CI status:** green on Linux and Windows — build, 333 tests, headless reference demo and
-Windows named-pipe demo ([CI runs](https://github.com/SergeyGer/AetherWorkspace/actions/workflows/ci.yml)).
+## Where to go next
 
-## Current status
-
-| Area | Status |
+| I want to… | Page |
 |---|---|
-| M0 feasibility & engineering foundations (AW-001…AW-006) | **Complete** |
-| v0.1.0 MVP vertical slice (AW-007…AW-015) | **Complete** — three-process workflow, guarded executor, private summary, denial paths, E2E |
-| v0.2.0 reliability & observability (AW-016…AW-020) | **Implemented for the tested scope** — bounded queues/dedupe + RPC retries, hang/kill/broker-disconnect fault injection, heartbeat/restart, IPC benchmark baseline, offline mode + provider health, rotating/retained hash-chained audit with cross-restart continuation. Windows reference benchmarks and OS-level blocked-egress capture remain |
-| v0.3.0 bounded FDC3 (AW-021…AW-024) | **Implemented for the declared bounded subset** — `fdc3.instrument` + `fdc3.organization` contexts, bounded intent resolution (`ViewInstrument`/`ViewAnalysis`/`ViewChart`), app-directory subset; v0.3.1 added official FDC3 3.0 JSON-Schema validation with an independent Python validator + deviation register. No conformance claim — AW-024 closed for the practicable scope: official FDC3 3.0 JSON-Schema validation + runtime DACP interop with FINOS Sail (5/5 checks). Third-party conformance runner not applicable |
-| v0.4.0…v1.0.0 | **Not started** |
+| Understand the product and boundaries | [Project status](Project-Status) · [Known limitations](Known-Limitations) |
+| Explore the design | [Architecture](Architecture) · [Decision log](Decision-Log) · [Repository layout](Repository-Layout) |
+| Get the code running | [README quick start](https://github.com/SergeyGer/AetherWorkspace/blob/main/README.md#quick-start) · [Quick start](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/quickstart.md) |
+| See the end-to-end story | [Narrated demo](Narrated-Demo) |
+| Work on the code | [Development guide](Development-Guide) |
+| Test on physical Windows 11 | [Testing strategy – Windows 11](Testing-Strategy-Windows11) |
+| Track release readiness | [Roadmap](Roadmap) · [Release criteria](Release-Criteria) |
 
-The authoritative evidence lives in the repository: tests, demo scripts, benchmark
-records and status documents. If a claim is not backed by a test or measured baseline, it
-is not made.
+## Current state
 
-## Start here
-
-- [README](https://github.com/SergeyGer/AetherWorkspace/blob/main/README.md) — overview, status, quick start
-- [Quick start](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/quickstart.md) — build, run and demo instructions
-- [Implementation status](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/IMPLEMENTATION_STATUS.md) — AW-001…AW-038 with evidence
-- [Architecture](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/architecture/overview.md) · [ADRs](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/adr/)
-- [Threat model](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/security/threat-model.md) · [Limitations](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/limitations.md)
-- [Benchmarks](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/BENCHMARKS.md) · [FDC3 supported subset](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/fdc3/supported-subset.md)
-- [Issues](https://github.com/SergeyGer/AetherWorkspace/issues) · [Milestones](https://github.com/SergeyGer/AetherWorkspace/milestones) · [Planning baseline](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/planning/)
+- **Released:** v0.1.0 … **v0.6.0** (v0.5.0 = durable layouts/Live Inspector/diagnostics,
+  v0.6.0 = review-only developer contract studio).
+- **In progress:** **v1.0.0** — reproducible release verification (AW-036 done), final public
+  documentation/narrated demo and the final R1 acceptance gate.
+- **Quality gates:** required Linux + Windows + WPF-UI CI checks, branch protection, and a physical
+  Windows 11 reference-desktop lane. Current physical release-run evidence: **491 passed / 0 failed**.
+- **Docking:** AW-030 not planned (no go decision); top-level window arrangement remains supported.
 
 ## Ground rules
 
-- Synthetic data only; no real financial or personal data, no credentials in the repo.
-- AI output is an untrusted proposal; deterministic validation/authorization/execution.
-- Cloud is disabled by default; RESTRICTED/UNKNOWN data never reaches a cloud provider.
-- No network listener and no telemetry egress by default.
-
-**Windows 11 R1 evidence:** first physical reference-desktop `release-full` run passed on 2026-11-16 for v0.4.0 (sanitized summary in the wiki Testing Strategy page). v0.4.1 patch records the evidence and fixes TRX counter aggregation.
+- Synthetic data only; no real financial/personal data and no credentials in the repository.
+- AI output is an untrusted proposal; validation/authorization/execution are deterministic.
+- Cloud is denied by default; `RESTRICTED`/`UNKNOWN` data never reaches a cloud provider.
+- No network listener, no telemetry egress by default; diagnostics export is local and sanitized.
