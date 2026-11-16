@@ -60,6 +60,15 @@ offscreen windows, two-monitor restore to the saved secondary display, missing-m
 fallback, and corrupt-layout denial. Sanitized summary:
 [evidence/2026-11-16-windows11-wt05-layout](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-16-windows11-wt05-layout.md).
 
+## v1.0.2 clean-machine desktop bundle verification (2026-11-16)
+
+The published `AetherWorkspace-v1.0.2-windows-x64-desktop.zip` was verified on the physical
+Windows 11 reference laptop: all release assets **VERIFY PASS**; packaged headless self-test
+`status=succeeded` (6/6 steps); packaged GUI run produced 6/6 Succeeded steps with the three real
+WPF sample windows open, private summary and Inspector available. Sanitized evidence:
+[desktop bundle verification](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-16-windows11-v1.0.2-desktop-bundle.md).
+This closes the desktop-package usability evidence in the post-v1.0 gap assessment (G-01/G-11).
+
 ## Docs
 
 - [Windows 11 reference strategy](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/windows11-reference.md)

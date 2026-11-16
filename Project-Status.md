@@ -16,6 +16,7 @@ repository tests/scripts; physical-desktop evidence is summarized in the
 | v0.5 durable layouts, Inspector, diagnostics (AW-031…AW-033) | **Released (v0.5.0)** | strict workspace-layout model/planner + atomic store, Save/Restore RPC with capabilities/audit, Windows display topology (device/work-area/DPI), WT-05 layout suite (`layout05`) in CI + reference orchestrator; physical dual-monitor run PASS (484/484 at that increment, later 491/491 release run); WPF Live Inspector timeline; sanitized local diagnostics export (no telemetry) |
 | v0.6 contract studio (AW-034…AW-035) | **Released (v0.6.0)** | review-only bounded draft generators (registry/proto/schema), untrusted staging envelopes, CLI generate/review/apply `--confirm`, validation gate with breaking-change classification + forbidden paths; contracts suite 63/63; Windows CLI smoke |
 | v1.0 reproducible release (AW-036…AW-038) | **Released (v1.0.0), corrective v1.0.1** | AW-036 release-verification script + reproducibility guide (verified v0.6.0 assets: VERIFY PASS, SPDX-2.2, 64 packages); final documentation/narrated demo and acceptance gate pending |
+| v1.0.2 packaged-desktop diagnostics/verification | **Released (clean-machine verified)** | Windows bundle self-test + diagnostics collector; WPF sample heartbeat/diagnostics; real-WPF-sample CI regression (WT-04-09). Clean-machine: assets VERIFY PASS, self-test 6/6 steps, GUI 6/6 Succeeded with three open WPF windows — G-01/G-11 closed |
 | v1.0.1 corrective release (post-v1.0 gap assessment) | **Released** | Windows x64 WPF desktop bundle in releases (Shell + 3 WPF apps + broker + launcher), docs reconciliation, R1 provenance record, machine-readable acceptance manifest; remaining findings explicitly dispositioned (PUBLIC-only cloud ADR-009, template-based studio ADR-010, planned v1.1 gaps) |
 | AW-030 owned-window docking | **Not planned** | no go decision from the feasibility spike; top-level arrangement remains the supported path |
 
@@ -35,6 +36,7 @@ boundaries. The latest desktop-milestone evidence remains the v0.5.0 dual-monito
 
 ## Links
 
+- [v1.0.2 clean-machine evidence](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-16-windows11-v1.0.2-desktop-bundle.md)
 - [Gap-assessment response and dispositions](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/audit/2026-11-16-gap-assessment-response.md)
 - [Implementation status (repository mapping)](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/IMPLEMENTATION_STATUS.md)
 - [Windows 11 testing strategy](Testing-Strategy-Windows11)

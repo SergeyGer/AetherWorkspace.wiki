@@ -24,7 +24,7 @@ or performance guarantees. Detailed status, evidence and technical reference liv
 
 ## Current state
 
-- **Released:** v0.1.0 … **v1.0.1** (v1.0.0 reproducible reference release; v1.0.1 corrective: Windows desktop bundle, evidence governance, docs) (v0.5.0 = durable layouts/Live Inspector/diagnostics,
+- **Released:** v0.1.0 … **v1.0.2** (v1.0.0 reproducible reference release; v1.0.1 corrective: Windows desktop bundle, evidence governance, docs; v1.0.2: packaged self-test/diagnostics and clean-machine desktop verification) (v0.5.0 = durable layouts/Live Inspector/diagnostics,
   v0.6.0 = review-only developer contract studio).
 - **Current:** v1.0.1 corrective release published; post-v1.0 findings dispositioned in the
   repository gap-assessment response (planned improvements beyond v1.0.x are documented, not claimed).
