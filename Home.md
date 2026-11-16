@@ -42,3 +42,5 @@ is not made.
 - AI output is an untrusted proposal; deterministic validation/authorization/execution.
 - Cloud is disabled by default; RESTRICTED/UNKNOWN data never reaches a cloud provider.
 - No network listener and no telemetry egress by default.
+
+**Windows 11 R1 evidence:** first physical reference-desktop `release-full` run passed on 2026-11-16 for v0.4.0 (sanitized summary in the wiki Testing Strategy page). v0.4.1 patch records the evidence and fixes TRX counter aggregation.

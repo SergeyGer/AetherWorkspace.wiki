@@ -33,6 +33,23 @@ lane; portable privacy tests in the L1 lane. Physical-device run evidence is rec
 `tools/windows-test/Run-AetherTests.ps1` (`run-result.json` + environment manifest), retained
 locally and curated manually.
 
+## Recorded R1 evidence
+
+First physical **Windows 11 reference-desktop** release-gate run passed on **2026-11-16** for
+approved commit `e7007afa86c12312919e5a893dbb64d91b696a19` (v0.4.0):
+
+- `developer-smoke`, `daily-smoke`, `release-full` — **PASS** (exit 0); real Windows Named Pipes
+  GUI E2E with three sample child processes; zero inbound TCP listeners; clean worktree and no
+  global display/firewall/environment changes.
+- Reference device (sanitized): Windows 11 Pro build 26300 x64, Intel Core Ultra 7 255H,
+  63.3 GB RAM, Intel Arc 140T GPU, 1 monitor, 100% DPI, .NET SDK 10.0.401/10.0.404,
+  PowerShell 7.7.0.
+- Sanitized summary:
+  [evidence/2026-11-16-windows11-release-full](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-16-windows11-release-full.md).
+  Raw logs stay local (30-day retention); the laptop is never a GitHub runner.
+- v0.4.1 fixed TRX evidence aggregation for solution runs (per-project TRX; expected totals
+  445 portable + 2 windows-ui + 2 desktop-e2e = 449).
+
 ## Docs
 
 - [Windows 11 reference strategy](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/windows11-reference.md)
