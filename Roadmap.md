@@ -22,10 +22,10 @@ The reviewed plan index is
 ## Active milestones (execution brief v1.1–v1.5)
 
 **v1.1 — Demo-ready** (hero demo + local recording pipeline + v1.0 measurement gaps):
-[#75 AW-047](https://github.com/SergeyGer/AetherWorkspace/issues/75) storyboard/tests-to-scene ·
-[#76 AW-048](https://github.com/SergeyGer/AetherWorkspace/issues/76) catalog/chart fixtures ·
-[#77 AW-049](https://github.com/SergeyGer/AetherWorkspace/issues/77) Watchlist context publish ·
-[#78 AW-050](https://github.com/SergeyGer/AetherWorkspace/issues/78) Risk/Chart real render sync ·
+[#75 AW-047](https://github.com/SergeyGer/AetherWorkspace/issues/75) storyboard/tests-to-scene ✅ ·
+[#76 AW-048](https://github.com/SergeyGer/AetherWorkspace/issues/76) catalog/chart fixtures ✅ ·
+[#77 AW-049](https://github.com/SergeyGer/AetherWorkspace/issues/77) Watchlist context publish ✅ ·
+[#78 AW-050](https://github.com/SergeyGer/AetherWorkspace/issues/78) Risk/Chart real render sync ✅ ·
 [#79 AW-051](https://github.com/SergeyGer/AetherWorkspace/issues/79) compact demo layout ·
 [#80 AW-052](https://github.com/SergeyGer/AetherWorkspace/issues/80) PID/transport/trace/denial evidence ·
 [#81 AW-053](https://github.com/SergeyGer/AetherWorkspace/issues/81) optional LLM provenance (Track B) ·
@@ -51,6 +51,16 @@ The reviewed plan index is
 **v1.5 — Extensions:**
 [#91 AW-063](https://github.com/SergeyGer/AetherWorkspace/issues/91) Electron PoC evaluation ·
 [#92 AW-064](https://github.com/SergeyGer/AetherWorkspace/issues/92) broader FDC3 evaluation (gap G-07)
+
+## v1.1 progress
+
+AW-047…AW-050 are accepted (first automated increment, 2026-11-17): execution plan/storyboard/
+capture runbook; three-instrument catalog; Watchlist→Risk→Chart typed-context synchronization
+automated in the Windows UI CI lane with echo-loop audit assertion. Evidence:
+[interactive ticker sync](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-17-v1.1-interactive-ticker-sync.md).
+
+Next: AW-051/052/054 desktop polish/evidence, AW-065/066 measurements, AW-053 optional LLM,
+AW-055/056 local capture and media pipeline.
 
 ## Execution architecture
 

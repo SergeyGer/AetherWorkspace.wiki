@@ -29,6 +29,15 @@ screen-capture access.
 - **Track B — live LLM:** only after AW-053; real provider call, PUBLIC-only consent,
   provider/model provenance and a validated plan.
 
+## Current implementation progress
+
+- **Accepted:** three-instrument catalog, Watchlist→Risk→Chart typed-context synchronization with
+  echo-loop suppression (AW-048/049/050). Automated Windows GUI evidence:
+  [interactive ticker sync](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-17-v1.1-interactive-ticker-sync.md).
+- **Pending:** compact demo layout (#79), PID/transport/trace/denial Inspector evidence (#80),
+  optional LLM provenance (#81), local capture harness (#83) and media pipeline (#84). No video is
+  claimed until captured and reviewed.
+
 ## Gates
 
 All scenes must map to automated or physical evidence; the denial scene must occur before side
