@@ -42,8 +42,11 @@ screen-capture access.
 - **Accepted:** optional LLM-assisted planning with truthful provenance (#81) — a real PUBLIC OpenAI
   smoke passed 6/6 validated steps with one PUBLIC-only external attempt; Track B video caption
   still requires its own captured run.
-- **Pending:** WT/UI measurement (#93/#94), local capture harness (#83) and media pipeline (#84).
-  No video is claimed until captured and reviewed.
+- **Tooling ready:** approved-SHA preparation, OBS local WebSocket control, Track A/Track B capture
+  scenario (`Category=DemoCapture`), FFmpeg MP4/GIF build with measured-event captions and media QA
+  (`tools/demo/README.md`). Track B (LLM-assisted PUBLIC) is the primary track.
+- **Pending physical run:** WT/UI measurement (#93/#94) and the Track B capture + human review
+  (#83/#84). No video is claimed until captured and reviewed.
 
 ## Gates
 
