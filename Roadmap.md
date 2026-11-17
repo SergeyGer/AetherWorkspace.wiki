@@ -32,8 +32,8 @@ The reviewed plan index is
 [#82 AW-054](https://github.com/SergeyGer/AetherWorkspace/issues/82) clean bundle startup gate — automated smoke gate in release workflow (closes on v1.1.0 run) ·
 [#83 AW-055](https://github.com/SergeyGer/AetherWorkspace/issues/83) local capture harness ·
 [#84 AW-056](https://github.com/SergeyGer/AetherWorkspace/issues/84) media pipeline/README hero ·
-[#93 AW-065](https://github.com/SergeyGer/AetherWorkspace/issues/93) WT-04/WT-05 matrix (gap G-04) ·
-[#94 AW-066](https://github.com/SergeyGer/AetherWorkspace/issues/94) UI responsiveness (gap G-06)
+[#93 AW-065](https://github.com/SergeyGer/AetherWorkspace/issues/93) WT-04/WT-05 matrix (gap G-04) — ledger/exporter ready; physical run pending ·
+[#94 AW-066](https://github.com/SergeyGer/AetherWorkspace/issues/94) UI responsiveness (gap G-06) — telemetry/100-cycle runner ready; physical report pending
 
 **v1.2 — Heterogeneous UI:**
 [#85 AW-057](https://github.com/SergeyGer/AetherWorkspace/issues/85) WebView2 Chart app ·
@@ -65,8 +65,10 @@ AW-053 is accepted with a real PUBLIC LLM smoke (`planner=cloud-plan`, `usedMode
 validated steps, one PUBLIC-only external attempt): evidence
 [live LLM smoke](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-17-v1.1-live-llm-public-smoke.md).
 AW-054 packaged-bundle smoke is automated in the release workflow and closes on the v1.1.0 release
-run. Next measurement work: AW-065 WT matrix and AW-066 UI responsiveness (physical Windows 11),
-then AW-055/AW-056 capture/media pipeline.
+run. Measurement tooling is ready: AW-065 per-WT ledger/exporter and AW-066 shell frame/command/memory
+telemetry + 100-cycle local runner (CI runs a 3-cycle smoke). Physical Windows 11 runs are the
+remaining gate. Next: local capture harness/media pipeline (AW-055/AW-056), with Track B
+(LLM-assisted) as the primary hero video and Track A as the deterministic track.
 
 Next: AW-051/052/054 desktop polish/evidence, AW-065/066 measurements, AW-053 optional LLM,
 AW-055/056 local capture and media pipeline.

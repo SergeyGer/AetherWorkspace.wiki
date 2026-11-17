@@ -76,6 +76,15 @@ Windows desktop ZIP: clean extraction, bundled reference workflow, structured re
 (status=succeeded, six steps), leaked-owned-process check and a sanitized smoke manifest uploaded as
 `windows-desktop-smoke`. Physical visual confirmation stays in the recording runbook.
 
+## v1.1 measurement tooling (AW-065/AW-066)
+
+- `docs/testing/wt-matrix.md` — per-ID WT-04/WT-05 ledger with manual DPI/focus/topology procedure;
+  `tools/windows-test/Export-WtLedger.ps1` merges TRX results and manual entries into JSON/Markdown.
+- `docs/testing/ui-responsiveness.md` — WPF telemetry fields and the 100-cycle
+  `tools/windows-test/Measure-UiResponsiveness.ps1` runner; CI runs a 3-cycle smoke only.
+- Physical runs on the Windows 11 reference laptop produce the authoritative ledgers/reports; no
+  latency claim is made from the tooling or CI smoke alone.
+
 ## Docs
 
 - [Windows 11 reference strategy](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/windows11-reference.md)
