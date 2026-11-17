@@ -39,8 +39,11 @@ screen-capture access.
   [increment 2](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-17-v1.1-demo-layout-process-evidence.md).
 - **Automated:** packaged-bundle smoke gate (#82) runs in the release workflow (fresh extraction,
   bundled workflow, manifest) and closes on the v1.1.0 release.
-- **Pending:** optional LLM provenance (#81), WT/UI measurement (#93/#94), local capture harness
-  (#83) and media pipeline (#84). No video is claimed until captured and reviewed.
+- **Accepted:** optional LLM-assisted planning with truthful provenance (#81) — a real PUBLIC OpenAI
+  smoke passed 6/6 validated steps with one PUBLIC-only external attempt; Track B video caption
+  still requires its own captured run.
+- **Pending:** WT/UI measurement (#93/#94), local capture harness (#83) and media pipeline (#84).
+  No video is claimed until captured and reviewed.
 
 ## Gates
 
