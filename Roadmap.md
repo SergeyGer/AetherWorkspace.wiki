@@ -26,10 +26,10 @@ The reviewed plan index is
 [#76 AW-048](https://github.com/SergeyGer/AetherWorkspace/issues/76) catalog/chart fixtures ✅ ·
 [#77 AW-049](https://github.com/SergeyGer/AetherWorkspace/issues/77) Watchlist context publish ✅ ·
 [#78 AW-050](https://github.com/SergeyGer/AetherWorkspace/issues/78) Risk/Chart real render sync ✅ ·
-[#79 AW-051](https://github.com/SergeyGer/AetherWorkspace/issues/79) compact demo layout ·
-[#80 AW-052](https://github.com/SergeyGer/AetherWorkspace/issues/80) PID/transport/trace/denial evidence ·
+[#79 AW-051](https://github.com/SergeyGer/AetherWorkspace/issues/79) compact demo layout ✅ ·
+[#80 AW-052](https://github.com/SergeyGer/AetherWorkspace/issues/80) PID/transport/trace/denial evidence ✅ ·
 [#81 AW-053](https://github.com/SergeyGer/AetherWorkspace/issues/81) optional LLM provenance (Track B) ·
-[#82 AW-054](https://github.com/SergeyGer/AetherWorkspace/issues/82) clean bundle startup gate ·
+[#82 AW-054](https://github.com/SergeyGer/AetherWorkspace/issues/82) clean bundle startup gate — automated smoke gate in release workflow (closes on v1.1.0 run) ·
 [#83 AW-055](https://github.com/SergeyGer/AetherWorkspace/issues/83) local capture harness ·
 [#84 AW-056](https://github.com/SergeyGer/AetherWorkspace/issues/84) media pipeline/README hero ·
 [#93 AW-065](https://github.com/SergeyGer/AetherWorkspace/issues/93) WT-04/WT-05 matrix (gap G-04) ·
@@ -54,10 +54,16 @@ The reviewed plan index is
 
 ## v1.1 progress
 
-AW-047…AW-050 are accepted (first automated increment, 2026-11-17): execution plan/storyboard/
+AW-047…AW-052 are accepted (two automated increments, 2026-11-17): execution plan/storyboard/
 capture runbook; three-instrument catalog; Watchlist→Risk→Chart typed-context synchronization
-automated in the Windows UI CI lane with echo-loop audit assertion. Evidence:
-[interactive ticker sync](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-17-v1.1-interactive-ticker-sync.md).
+automated in the Windows UI CI lane with echo-loop audit assertion; deterministic demo-grid layout
+with a compact Demo layout action; real PID/app-id/transport badges and readable Inspector evidence
+events. Evidence: [increment 1](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-17-v1.1-interactive-ticker-sync.md)
+· [increment 2](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-17-v1.1-demo-layout-process-evidence.md).
+
+AW-054 packaged-bundle smoke (fresh extraction + workflow + manifest) is automated in the release
+workflow and closes on the v1.1.0 release run. Next measurement work: AW-065 WT matrix and AW-066 UI
+responsiveness (physical Windows 11), then AW-053 optional LLM provenance and AW-055/AW-056 capture.
 
 Next: AW-051/052/054 desktop polish/evidence, AW-065/066 measurements, AW-053 optional LLM,
 AW-055/056 local capture and media pipeline.
