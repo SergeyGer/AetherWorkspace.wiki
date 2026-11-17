@@ -69,6 +69,13 @@ WPF sample windows open, private summary and Inspector available. Sanitized evid
 [desktop bundle verification](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-16-windows11-v1.0.2-desktop-bundle.md).
 This closes the desktop-package usability evidence in the post-v1.0 gap assessment (G-01/G-11).
 
+## Packaged-bundle smoke gate (v1.1 AW-054)
+
+The release workflow runs `tools/windows-test/Invoke-PackagedBundleSmoke.ps1` on the freshly built
+Windows desktop ZIP: clean extraction, bundled reference workflow, structured result validation
+(status=succeeded, six steps), leaked-owned-process check and a sanitized smoke manifest uploaded as
+`windows-desktop-smoke`. Physical visual confirmation stays in the recording runbook.
+
 ## Docs
 
 - [Windows 11 reference strategy](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/windows11-reference.md)

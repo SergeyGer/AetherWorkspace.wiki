@@ -34,9 +34,13 @@ screen-capture access.
 - **Accepted:** three-instrument catalog, Watchlist→Risk→Chart typed-context synchronization with
   echo-loop suppression (AW-048/049/050). Automated Windows GUI evidence:
   [interactive ticker sync](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-17-v1.1-interactive-ticker-sync.md).
-- **Pending:** compact demo layout (#79), PID/transport/trace/denial Inspector evidence (#80),
-  optional LLM provenance (#81), local capture harness (#83) and media pipeline (#84). No video is
-  claimed until captured and reviewed.
+- **Accepted:** deterministic demo-grid + compact Demo layout action (#79), real PID/app-id/
+  transport badges and readable Inspector evidence (#80). Evidence:
+  [increment 2](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-17-v1.1-demo-layout-process-evidence.md).
+- **Automated:** packaged-bundle smoke gate (#82) runs in the release workflow (fresh extraction,
+  bundled workflow, manifest) and closes on the v1.1.0 release.
+- **Pending:** optional LLM provenance (#81), WT/UI measurement (#93/#94), local capture harness
+  (#83) and media pipeline (#84). No video is claimed until captured and reviewed.
 
 ## Gates
 
