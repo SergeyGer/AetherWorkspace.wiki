@@ -1,26 +1,70 @@
 # Roadmap
 
-Milestone names denote capability gates, not calendar deadlines. Each milestone is
-defined by its GitHub issues; release labels only follow completed exit gates.
+Milestone names denote capability gates, not calendar deadlines. Every work item is a GitHub Issue
+with acceptance criteria; a milestone closes only when its required issues close with evidence.
+The reviewed plan index is
+[`docs/planning/v1.1-v1.5-execution-plan.md`](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/planning/v1.1-v1.5-execution-plan.md).
 
-| Milestone | Issues | Current status |
+## Completed milestones
+
+| Milestone | Issues | Status |
 |---|---|---|
-| M0 | [AW-001](https://github.com/SergeyGer/AetherWorkspace/issues/1), [AW-002](https://github.com/SergeyGer/AetherWorkspace/issues/2), [AW-003](https://github.com/SergeyGer/AetherWorkspace/issues/3), [AW-004](https://github.com/SergeyGer/AetherWorkspace/issues/4), [AW-005](https://github.com/SergeyGer/AetherWorkspace/issues/5), [AW-006](https://github.com/SergeyGer/AetherWorkspace/issues/6) | Complete — foundation implemented with tests and evidence |
-| v0.1.0 | [AW-007](https://github.com/SergeyGer/AetherWorkspace/issues/7), [AW-008](https://github.com/SergeyGer/AetherWorkspace/issues/8), [AW-009](https://github.com/SergeyGer/AetherWorkspace/issues/9), [AW-010](https://github.com/SergeyGer/AetherWorkspace/issues/10), [AW-011](https://github.com/SergeyGer/AetherWorkspace/issues/11), [AW-012](https://github.com/SergeyGer/AetherWorkspace/issues/12), [AW-013](https://github.com/SergeyGer/AetherWorkspace/issues/13), [AW-014](https://github.com/SergeyGer/AetherWorkspace/issues/14), [AW-015](https://github.com/SergeyGer/AetherWorkspace/issues/15) | Complete — vertical slice implemented with multi-process E2E |
-| v0.2.0 | [AW-016](https://github.com/SergeyGer/AetherWorkspace/issues/16), [AW-017](https://github.com/SergeyGer/AetherWorkspace/issues/17), [AW-018](https://github.com/SergeyGer/AetherWorkspace/issues/18), [AW-019](https://github.com/SergeyGer/AetherWorkspace/issues/19), [AW-020](https://github.com/SergeyGer/AetherWorkspace/issues/20) | Implemented for the tested scope — bounded queues/dedupe + RPC retries, hang/kill/broker-disconnect fault injection, heartbeat/restart, IPC benchmark, offline mode + provider health, rotating/retained hash-chained audit with cross-restart continuation. Windows reference benchmarks and OS-level blocked-egress capture remain |
-| v0.3.0 | [AW-021](https://github.com/SergeyGer/AetherWorkspace/issues/21), [AW-022](https://github.com/SergeyGer/AetherWorkspace/issues/22), [AW-023](https://github.com/SergeyGer/AetherWorkspace/issues/23), [AW-024](https://github.com/SergeyGer/AetherWorkspace/issues/24) | Implemented for the declared bounded subset — `fdc3.instrument`/`fdc3.organization`, bounded intents and app-directory projection; v0.3.1 external standards interop increment (official FDC3 3.0 JSON schemas validated independently + deviation register). AW-024 closed for the practicable scope with runtime DACP interop vs FINOS Sail; user channels remain unsupported; no conformance claim |
-| v0.4.0 | [AW-025](https://github.com/SergeyGer/AetherWorkspace/issues/25), [AW-026](https://github.com/SergeyGer/AetherWorkspace/issues/26), [AW-027](https://github.com/SergeyGer/AetherWorkspace/issues/27), [AW-028](https://github.com/SergeyGer/AetherWorkspace/issues/28), [AW-029](https://github.com/SergeyGer/AetherWorkspace/issues/29) | Not started |
-| v0.5.0 | [AW-030](https://github.com/SergeyGer/AetherWorkspace/issues/30), [AW-031](https://github.com/SergeyGer/AetherWorkspace/issues/31), [AW-032](https://github.com/SergeyGer/AetherWorkspace/issues/32), [AW-033](https://github.com/SergeyGer/AetherWorkspace/issues/33) | Not started |
-| v0.6.0 | [AW-034](https://github.com/SergeyGer/AetherWorkspace/issues/34), [AW-035](https://github.com/SergeyGer/AetherWorkspace/issues/35) | Not started |
-| v1.0.0 | [AW-036](https://github.com/SergeyGer/AetherWorkspace/issues/36), [AW-037](https://github.com/SergeyGer/AetherWorkspace/issues/37), [AW-038](https://github.com/SergeyGer/AetherWorkspace/issues/38) | Not started |
+| M0 foundations | [AW-001…AW-006](https://github.com/SergeyGer/AetherWorkspace/issues?q=is%3Aissue+AW-00) | Complete — contracts, broker, threat model, benchmarks, CI |
+| v0.1.0 MVP | [AW-007…AW-015](https://github.com/SergeyGer/AetherWorkspace/issues/7) | Complete — three-process workflow, guarded executor, policy denials, E2E |
+| v0.2.0 reliability | [AW-016…AW-020](https://github.com/SergeyGer/AetherWorkspace/issues/16) | Complete for the tested scope — bounded queues/dedupe, fault injection, heartbeat/restart, audit, benchmarks |
+| v0.3.0 bounded FDC3 | [AW-021…AW-024](https://github.com/SergeyGer/AetherWorkspace/issues/21) | Complete for the declared subset — contexts/intents/app-directory, official schema validation, DACP interop; no conformance claim |
+| v0.4.0 privacy/model routing | [AW-025…AW-029](https://github.com/SergeyGer/AetherWorkspace/issues/25) | Released — detectors/escalation, token vault, model router, evaluation smoke, Windows 11 R1 evidence |
+| v0.5.0 layouts/Inspector | [AW-031…AW-033](https://github.com/SergeyGer/AetherWorkspace/issues/31) | Released — durable multi-monitor layouts, Live Inspector, sanitized diagnostics export |
+| v0.6.0 contract studio | [AW-034…AW-035](https://github.com/SergeyGer/AetherWorkspace/issues/34) | Released — review-only template draft/validation gate |
+| v1.0.0 reproducible release | [AW-036…AW-038](https://github.com/SergeyGer/AetherWorkspace/issues/36) | Released — clean-machine desktop bundle, evidence, SBOM/checksums |
+| v1.0.1/v1.0.2 corrective | [gap-assessment response](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/audit/2026-11-16-gap-assessment-response.md) | Released — desktop packaging, evidence-governance fixes, packaged self-test/diagnostics, clean-machine desktop verification |
 
-## Notes
+## Active milestones (execution brief v1.1–v1.5)
 
-- The issue backlog is imported from the v3.0 GitHub Planning Kit (stable `AW-` ids).
-- Dependencies between issues are recorded in the issue bodies; after import they should
-  be linked as GitHub dependencies where appropriate.
-- Windows-only components (named pipes, WPF shell/sample windows, Win32 window
-  placement) are implemented and compile-verified; the Windows CI job provides runtime
-  evidence. Cross-process docking is excluded from the MVP and not evaluated.
-- See the [implementation status](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/IMPLEMENTATION_STATUS.md) for evidence and
-  [limitations](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/limitations.md) for non-claims.
+**v1.1 — Demo-ready** (hero demo + local recording pipeline + v1.0 measurement gaps):
+[#75 AW-047](https://github.com/SergeyGer/AetherWorkspace/issues/75) storyboard/tests-to-scene ·
+[#76 AW-048](https://github.com/SergeyGer/AetherWorkspace/issues/76) catalog/chart fixtures ·
+[#77 AW-049](https://github.com/SergeyGer/AetherWorkspace/issues/77) Watchlist context publish ·
+[#78 AW-050](https://github.com/SergeyGer/AetherWorkspace/issues/78) Risk/Chart real render sync ·
+[#79 AW-051](https://github.com/SergeyGer/AetherWorkspace/issues/79) compact demo layout ·
+[#80 AW-052](https://github.com/SergeyGer/AetherWorkspace/issues/80) PID/transport/trace/denial evidence ·
+[#81 AW-053](https://github.com/SergeyGer/AetherWorkspace/issues/81) optional LLM provenance (Track B) ·
+[#82 AW-054](https://github.com/SergeyGer/AetherWorkspace/issues/82) clean bundle startup gate ·
+[#83 AW-055](https://github.com/SergeyGer/AetherWorkspace/issues/83) local capture harness ·
+[#84 AW-056](https://github.com/SergeyGer/AetherWorkspace/issues/84) media pipeline/README hero ·
+[#93 AW-065](https://github.com/SergeyGer/AetherWorkspace/issues/93) WT-04/WT-05 matrix (gap G-04) ·
+[#94 AW-066](https://github.com/SergeyGer/AetherWorkspace/issues/94) UI responsiveness (gap G-06)
+
+**v1.2 — Heterogeneous UI:**
+[#85 AW-057](https://github.com/SergeyGer/AetherWorkspace/issues/85) WebView2 Chart app ·
+[#86 AW-058](https://github.com/SergeyGer/AetherWorkspace/issues/86) typed-context WebView2 bridge
+
+**v1.3 — Hybrid AI:**
+[#87 AW-059](https://github.com/SergeyGer/AetherWorkspace/issues/87) provider-agnostic configuration ·
+[#88 AW-060](https://github.com/SergeyGer/AetherWorkspace/issues/88) ≥100-command gold corpus + metrics (gap G-02) ·
+[#95 AW-067](https://github.com/SergeyGer/AetherWorkspace/issues/95) local model/credential lifecycle (gap G-10)
+
+**v1.4 — Privacy gateway:**
+[#89 AW-061](https://github.com/SergeyGer/AetherWorkspace/issues/89) INTERNAL-cloud security decision (gap G-03) ·
+[#90 AW-062](https://github.com/SergeyGer/AetherWorkspace/issues/90) conditional tokenization/adversarial egress (gap G-03)
+
+**v1.5 — Extensions:**
+[#91 AW-063](https://github.com/SergeyGer/AetherWorkspace/issues/91) Electron PoC evaluation ·
+[#92 AW-064](https://github.com/SergeyGer/AetherWorkspace/issues/92) broader FDC3 evaluation (gap G-07)
+
+## Execution architecture
+
+- Remote Linux engineering (DeepSeek Harness/Hetzner) writes code/tests/scripts/PRs and runs Linux
+  suites; it does **not** operate the laptop desktop or record video.
+- The Windows 11 laptop executes GUI automation and OBS/FFmpeg capture locally under an approved
+  SHA. No inbound remote control and no public self-hosted runner on the laptop.
+- See [Demo & Video Production](Demo-and-Video-Production) and the
+  [Windows 11 Demo Capture Runbook](Windows-11-Demo-Capture-Runbook).
+
+## Issue governance
+
+- Issue template: problem/outcome, scope/non-goals, technical notes, dependencies, testable
+  acceptance criteria, CI/Windows 11 evidence, files, security/privacy, Definition of Done.
+- Close an issue only when every acceptance criterion and linked PR/CI/reference-laptop evidence
+  pass. Defer unbuilt work explicitly instead of marking it complete.
+- Status vocabulary: Proposed / In Progress / In Review / Accepted / Deferred.

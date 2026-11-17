@@ -1,0 +1,37 @@
+# Demo & Video Production
+
+The v1.1 hero demonstration is produced **locally on the physical Windows 11 laptop**. The remote
+Linux engineering plane authors code, tests, scripts and Issue/Wiki updates but has no desktop or
+screen-capture access.
+
+## Source of truth
+
+- [Storyboard](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/demo/storyboard.md) —
+  scenes, timing, truthful captions, claim guardrails.
+- [Acceptance matrix](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/demo/acceptance-matrix.md) —
+  tests-to-scene mapping and mandatory recording gates.
+- [Recording runbook](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/demo/recording-runbook.md) —
+  local preflight, capture, failure codes and privacy rules.
+- [Execution plan v1.1–v1.5](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/planning/v1.1-v1.5-execution-plan.md).
+
+## Deliverables (targets until captured)
+
+| Asset | Target |
+|---|---|
+| `demo-hero.mp4` | 80–95 s, H.264/yuv420p, 1920×1080, silent-first with English lower-third captions |
+| `demo-preview.gif` | 8–12 s crop of command → arrange → ticker switch, ≤8 MB |
+| Manifest | commit SHA, environment, event times, plan provider/usedModel, window PIDs, tickers, trace id, policy outcome, output hashes |
+
+## Two truthful tracks
+
+- **Track A — deterministic:** “One command launches three independent applications through
+  policy-governed desktop orchestration.” UI must display `usedModel=false`.
+- **Track B — live LLM:** only after AW-053; real provider call, PUBLIC-only consent,
+  provider/model provenance and a validated plan.
+
+## Gates
+
+All scenes must map to automated or physical evidence; the denial scene must occur before side
+effects; synthetic-only privacy checks and human review are mandatory. No fabricated success state,
+fake PID, false trace or unmeasured latency claim is allowed. Media assets are not published until
+the operator approves the captured run.

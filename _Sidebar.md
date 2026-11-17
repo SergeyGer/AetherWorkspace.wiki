@@ -10,6 +10,8 @@
 - [Testing strategy – Windows 11](Testing-Strategy-Windows11)
 - [Release criteria](Release-Criteria)
 - [Known limitations](Known-Limitations)
+- [Demo & Video Production](Demo-and-Video-Production)
+- [Windows 11 Demo Capture Runbook](Windows-11-Demo-Capture-Runbook)
 - [Narrated demo](Narrated-Demo)
 
 ### Repository

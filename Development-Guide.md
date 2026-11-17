@@ -48,3 +48,11 @@ dotnet build AetherWorkspace.slnx -c Release
 dotnet build tests/Aether.Shell.UiTests/Aether.Shell.UiTests.csproj -c Release
 dotnet test  tests/Aether.Shell.UiTests/Aether.Shell.UiTests.csproj -c Release --no-build
 ```
+
+## v1.1–v1.5 execution
+
+The next milestones (demo-ready hero, heterogeneous UI, hybrid AI, privacy gateway, extensions) are
+tracked in the [Roadmap](Roadmap) and the
+[execution plan](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/planning/v1.1-v1.5-execution-plan.md).
+Local Windows demo capture is documented in the
+[Windows 11 Demo Capture Runbook](Windows-11-Demo-Capture-Runbook).
