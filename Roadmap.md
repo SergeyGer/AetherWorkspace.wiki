@@ -97,3 +97,11 @@ The v1.2 WebView2 chart and bridge are implemented and merged on `f984953` (#127
 tickers acknowledged by the local renderer, forced fallback path, packaging/CI wiring and unit/E2E
 coverage. Windows UI CI is green including the real WebView2 renderer. A physical Windows 11
 reference-desktop run is still required before #85/#86 close; evidence lands after the gate.
+
+## v1.3 progress
+
+Per-capability providers and fail-closed config (#87), the Apache-2.0 `qwen2.5:7b` local profile and
+credential lifecycle adapter (#95, physical measurement pending), and the ≥100-command gold corpus
+with a live OpenAI evaluation (#88) are merged on `220d1418`. Live result: semantic plan accuracy
+98.75%, denial accuracy 100%, TTFT p50/p95/p99 531/822/1213 ms, latency 1633/2172/2724 ms, estimated
+cost $0.026556 over 2 trials/240 requests; hardware fingerprint and sanitized report are committed.

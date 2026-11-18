@@ -48,6 +48,12 @@ The primary Track B demo is validated on the physical reference laptop and the 1
 responsiveness baseline is accepted. AW-065 manual WT rows are **formal exceptions, not PASS**,
 tracked by #120.
 
+## v1.3 in progress — hybrid AI (2026-11-18)
+
+Per-capability provider catalog, local planning route and credential lifecycle (#87 closed, #95
+pending physical local measurement), plus the 120-item gold corpus and live gpt-4o-mini evaluation
+(#88 closed: 98.75% plan / 100% denial, measured TTFT). Evidence is linked from the Roadmap.
+
 ## v1.2 in progress — WebView2 bridge (2026-11-18)
 
 Merged on `f984953`: independent WebView2 chart host (`sample.chart.webview2`), strict
