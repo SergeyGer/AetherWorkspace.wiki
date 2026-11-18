@@ -48,6 +48,11 @@ The primary Track B demo is validated on the physical reference laptop and the 1
 responsiveness baseline is accepted. AW-065 manual WT rows are **formal exceptions, not PASS**,
 tracked by #120.
 
+## v1.4 closed — privacy gateway rejection (2026-11-18)
+
+ADR-011 rejects sanitized INTERNAL cloud routing for v1.x; cloud stays PUBLIC-only, the latent policy
+branch is hard-disabled and the token vault is local-only. #89/#90 closed with default-denial tests.
+
 ## v1.3 in progress — hybrid AI (2026-11-18)
 
 Per-capability provider catalog, local planning route and credential lifecycle (#87 closed, #95
