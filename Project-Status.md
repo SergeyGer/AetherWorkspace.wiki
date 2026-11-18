@@ -47,3 +47,10 @@ boundaries. The latest desktop-milestone evidence remains the v0.5.0 dual-monito
 The primary Track B demo is validated on the physical reference laptop and the 100-cycle UI
 responsiveness baseline is accepted. AW-065 manual WT rows are **formal exceptions, not PASS**,
 tracked by #120.
+
+## Released: v1.1.0 (2026-11-18)
+
+`v1.1.0` is published with Windows x64 desktop/headless/source/SBOM/checksums assets; packaged
+bundle smoke PASS and independent full-asset verification returned **VERIFY PASS**. The clean
+Track B hero capture, UI responsiveness baseline and WT formal exceptions are linked from the
+Roadmap. The documented formal exceptions remain unverified and tracked by #120.

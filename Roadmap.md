@@ -21,7 +21,7 @@ The reviewed plan index is
 
 ## Active milestones (execution brief v1.1–v1.5)
 
-**v1.1 — Demo-ready** (hero demo + local recording pipeline + v1.0 measurement gaps):
+**v1.1 — Demo-ready — ✅ released as v1.1.0 (2026-11-18)** (hero demo + local recording pipeline + v1.0 measurement gaps):
 [#75 AW-047](https://github.com/SergeyGer/AetherWorkspace/issues/75) storyboard/tests-to-scene ✅ ·
 [#76 AW-048](https://github.com/SergeyGer/AetherWorkspace/issues/76) catalog/chart fixtures ✅ ·
 [#77 AW-049](https://github.com/SergeyGer/AetherWorkspace/issues/77) Watchlist context publish ✅ ·
@@ -29,7 +29,7 @@ The reviewed plan index is
 [#79 AW-051](https://github.com/SergeyGer/AetherWorkspace/issues/79) compact demo layout ✅ ·
 [#80 AW-052](https://github.com/SergeyGer/AetherWorkspace/issues/80) PID/transport/trace/denial evidence ✅ ·
 [#81 AW-053](https://github.com/SergeyGer/AetherWorkspace/issues/81) optional LLM provenance (Track B) ✅ ·
-[#82 AW-054](https://github.com/SergeyGer/AetherWorkspace/issues/82) clean bundle startup gate — automated smoke gate in release workflow (closes on v1.1.0 run) ·
+[#82 AW-054](https://github.com/SergeyGer/AetherWorkspace/issues/82) clean bundle startup gate — ✅ closed on the v1.1.0 release run (packaged smoke PASS) ·
 [#83 AW-055](https://github.com/SergeyGer/AetherWorkspace/issues/83) local capture harness — ✅ delivered/validated ·
 [#84 AW-056](https://github.com/SergeyGer/AetherWorkspace/issues/84) media pipeline/README hero — ✅ delivered/validated ·
 [#93 AW-065](https://github.com/SergeyGer/AetherWorkspace/issues/93) WT-04/WT-05 matrix (gap G-04) — ✅ automated PASS; manual rows are formal exceptions (#120) ·
