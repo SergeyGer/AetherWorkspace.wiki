@@ -1,5 +1,26 @@
 # Demo & Video Production
 
+## Track B hero delivered (2026-11-18)
+
+The clean physical capture passed the full local gate on approved
+`8aee5d34a25345e8d92d64e3834b02df64324de1`:
+
+- `planner=cloud-plan`, `usedModel=true`, trace `9a681503ba16a62018f9b05c43d18a9b`, 3 real PIDs,
+  VEGA/ORIN ticker scene;
+- OBS display capture with the Windows taskbar auto-hidden/restored; planner label fully readable;
+- validated media: 81.37 s H.264/1920×1080/yuv420p, 0 black intervals; GIF 367 KB;
+- operator review: no taskbar/terminal/personal windows.
+
+Hero assets:
+[`demo-preview.gif`](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/demo-preview.gif)
+and [`demo-hero.mp4`](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/demo-hero.mp4).
+Evidence:
+[2026-11-18 physical Track B demo gate](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-18-v1.1-track-b-demo-gate.md).
+
+The README “See it working” section publishes this primary Track B demo; Track A remains the
+deterministic `usedModel=false` secondary track.
+
+
 The v1.1 hero demonstration is produced **locally on the physical Windows 11 laptop**. The remote
 Linux engineering plane authors code, tests, scripts and Issue/Wiki updates but has no desktop or
 screen-capture access.

@@ -30,8 +30,8 @@ The reviewed plan index is
 [#80 AW-052](https://github.com/SergeyGer/AetherWorkspace/issues/80) PID/transport/trace/denial evidence ✅ ·
 [#81 AW-053](https://github.com/SergeyGer/AetherWorkspace/issues/81) optional LLM provenance (Track B) ✅ ·
 [#82 AW-054](https://github.com/SergeyGer/AetherWorkspace/issues/82) clean bundle startup gate — automated smoke gate in release workflow (closes on v1.1.0 run) ·
-[#83 AW-055](https://github.com/SergeyGer/AetherWorkspace/issues/83) local capture harness — tooling ready; physical recording pending ·
-[#84 AW-056](https://github.com/SergeyGer/AetherWorkspace/issues/84) media pipeline/README hero — tooling ready; physical Track B capture/review pending ·
+[#83 AW-055](https://github.com/SergeyGer/AetherWorkspace/issues/83) local capture harness — ✅ delivered/validated ·
+[#84 AW-056](https://github.com/SergeyGer/AetherWorkspace/issues/84) media pipeline/README hero — ✅ delivered/validated ·
 [#93 AW-065](https://github.com/SergeyGer/AetherWorkspace/issues/93) WT-04/WT-05 matrix (gap G-04) — ledger/exporter ready; physical run pending ·
 [#94 AW-066](https://github.com/SergeyGer/AetherWorkspace/issues/94) UI responsiveness (gap G-06) — telemetry/100-cycle runner ready; physical report pending
 
