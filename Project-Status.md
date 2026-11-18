@@ -50,6 +50,9 @@ tracked by #120.
 
 ## Released: v1.1.0 (2026-11-18)
 
+`v1.1.0` is published and fully verified. The narrated English hero and final-state social preview
+are on `main` as a presentation patch; **v1.1.1** follows operator review of the final media.
+
 `v1.1.0` is published with Windows x64 desktop/headless/source/SBOM/checksums assets; packaged
 bundle smoke PASS and independent full-asset verification returned **VERIFY PASS**. The clean
 Track B hero capture, UI responsiveness baseline and WT formal exceptions are linked from the

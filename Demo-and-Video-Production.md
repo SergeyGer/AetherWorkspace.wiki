@@ -1,5 +1,17 @@
 # Demo & Video Production
 
+## Narrated hero (2026-11-18)
+
+The published hero is an **English narrated** derivative of the clean capture: a social-preview intro,
+continuous synthetic professional voiceover (audience/problem → workflow → ticker/safety → GitHub
+link), 1-second crossfades, and a final GitHub URL/QR card. Duration 93.37 s; AAC 48 kHz; synthetic
+Edge neural TTS (no human voice claimed). The clean capture was rebuilt from the same raw recording
+with caption clamping so captions never overlap. Assets:
+[narrated MP4](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/demo-hero.mp4),
+[capture MP4](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/demo-hero-capture.mp4),
+and the final-state [social preview](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/social-preview.png).
+Evidence: `docs/testing/evidence/2026-11-18-v1.1-narrated-demo.md`.
+
 ## Track B hero delivered (2026-11-18)
 
 The clean physical capture passed the full local gate on approved
