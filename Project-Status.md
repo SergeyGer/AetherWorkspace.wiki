@@ -48,6 +48,12 @@ The primary Track B demo is validated on the physical reference laptop and the 1
 responsiveness baseline is accepted. AW-065 manual WT rows are **formal exceptions, not PASS**,
 tracked by #120.
 
+## v1.5 closed — extension decisions (2026-11-18)
+
+Electron adapter NO-GO (ADR-012) and no broader FDC3 surface (ADR-013), with measured footprint and
+rejection tests. v1.2/v1.3 code is merged; physical WebView2 gate and local-model measurement remain
+the only open evidence items before the cumulative release.
+
 ## v1.4 closed — privacy gateway rejection (2026-11-18)
 
 ADR-011 rejects sanitized INTERNAL cloud routing for v1.x; cloud stays PUBLIC-only, the latent policy

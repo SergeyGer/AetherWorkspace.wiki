@@ -111,3 +111,10 @@ cost $0.026556 over 2 trials/240 requests; hardware fingerprint and sanitized re
 The v1.4 privacy-gateway gate is closed as a **rejection** (#89/#90): ADR-011 keeps cloud PUBLIC-only,
 hard-disables the latent sanitized-INTERNAL branch, keeps the token vault local-only and proves
 default denial/zero external attempts. No zero-leak/PII/tokenization claim is made.
+
+## v1.5 progress
+
+Both extension evaluations are closed as explicit scope decisions: Electron adapter **NO-GO**
+(ADR-012; measured ~151 MiB vs ~3.6 MiB bundle, existing WebView2 evidence sufficient) and FDC3
+surface **no expansion** (ADR-013; rejected-surface matrix + tests). Remaining milestone work:
+physical v1.2 WebView2 gate and the v1.3 local-model measurement (#95), then release/tag.
