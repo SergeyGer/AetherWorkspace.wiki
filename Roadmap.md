@@ -89,3 +89,11 @@ AW-055/056 local capture and media pipeline.
 - Close an issue only when every acceptance criterion and linked PR/CI/reference-laptop evidence
   pass. Defer unbuilt work explicitly instead of marking it complete.
 - Status vocabulary: Proposed / In Progress / In Review / Accepted / Deferred.
+
+## v1.2 progress
+
+The v1.2 WebView2 chart and bridge are implemented and merged on `f984953` (#127): independent
+`sample.chart.webview2` process, strict .NET→JavaScript context projection, all three synthetic
+tickers acknowledged by the local renderer, forced fallback path, packaging/CI wiring and unit/E2E
+coverage. Windows UI CI is green including the real WebView2 renderer. A physical Windows 11
+reference-desktop run is still required before #85/#86 close; evidence lands after the gate.

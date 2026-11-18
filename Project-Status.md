@@ -48,6 +48,13 @@ The primary Track B demo is validated on the physical reference laptop and the 1
 responsiveness baseline is accepted. AW-065 manual WT rows are **formal exceptions, not PASS**,
 tracked by #120.
 
+## v1.2 in progress — WebView2 bridge (2026-11-18)
+
+Merged on `f984953`: independent WebView2 chart host (`sample.chart.webview2`), strict
+host→JavaScript typed-context bridge for NRST/VEGA/ORIN, JS render acknowledgements, runtime
+fallback, packaging/CI wiring and Windows E2E tests. Required CI is green; physical Windows 11
+reference evidence and issue closure follow the operator gate.
+
 ## Released: v1.1.1 (2026-11-18)
 
 Presentation patch published: narrated English hero published on YouTube (https://youtu.be/CFJJZX-QcnU),
