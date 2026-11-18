@@ -101,8 +101,9 @@ reference-desktop run is still required before #85/#86 close; evidence lands aft
 ## v1.3 progress
 
 Per-capability providers and fail-closed config (#87), the Apache-2.0 `qwen2.5:7b` local profile and
-credential lifecycle adapter (#95, physical measurement pending), and the ≥100-command gold corpus
-with a live OpenAI evaluation (#88) are merged on `220d1418`. Live result: semantic plan accuracy
+credential lifecycle adapter (#95, measured on a fresh Linux host: 4.9 GB RSS, ~23.5 s latency,
+limited 4-item scope), and the ≥100-command gold corpus with a live OpenAI evaluation (#88) are
+merged. Live result: semantic plan accuracy
 98.75%, denial accuracy 100%, TTFT p50/p95/p99 531/822/1213 ms, latency 1633/2172/2724 ms, estimated
 cost $0.026556 over 2 trials/240 requests; hardware fingerprint and sanitized report are committed.
 

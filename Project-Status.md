@@ -61,9 +61,10 @@ branch is hard-disabled and the token vault is local-only. #89/#90 closed with d
 
 ## v1.3 in progress — hybrid AI (2026-11-18)
 
-Per-capability provider catalog, local planning route and credential lifecycle (#87 closed, #95
-pending physical local measurement), plus the 120-item gold corpus and live gpt-4o-mini evaluation
-(#88 closed: 98.75% plan / 100% denial, measured TTFT). Evidence is linked from the Roadmap.
+Per-capability provider catalog, local planning route and credential lifecycle (#87/#95 closed;
+local profile measured on a fresh Linux host: 4.9 GB RSS, ~23.5 s latency, limited scope), plus the
+120-item gold corpus and live gpt-4o-mini evaluation (#88 closed: 98.75% plan / 100% denial,
+measured TTFT). Only the v1.2 physical WebView2 gate remains before the cumulative release.
 
 ## v1.2 in progress — WebView2 bridge (2026-11-18)
 
