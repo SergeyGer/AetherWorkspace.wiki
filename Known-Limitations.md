@@ -31,3 +31,11 @@
 
 Full detail: `docs/limitations.md`, `docs/security/threat-model.md`, and the versioned
 [Project status](Project-Status). Report vulnerabilities per `SECURITY.md`.
+
+## v1.1 WT formal exceptions
+
+DPI 125%/150% with rollback (WT-05-05), focus/keyboard/modal (WT-05-06), display-topology recovery
+(WT-05-03), physical child crash/hang recovery (WT-05-09) and manual Inspector/export privacy
+(WT-05-08) were **not executed** in the v1.1 cycle. They are recorded as **formal exceptions, not
+PASS**, tracked by issue #120. Do not describe them as verified. Evidence:
+`docs/testing/evidence/2026-11-18-v1.1-wt-formal-exceptions.md`.

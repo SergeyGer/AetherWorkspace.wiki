@@ -41,3 +41,9 @@ boundaries. The latest desktop-milestone evidence remains the v0.5.0 dual-monito
 - [Implementation status (repository mapping)](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/IMPLEMENTATION_STATUS.md)
 - [Windows 11 testing strategy](Testing-Strategy-Windows11)
 - [Repository layout](Repository-Layout) · [Known limitations](Known-Limitations)
+
+## v1.1 demo and measurements
+
+The primary Track B demo is validated on the physical reference laptop and the 100-cycle UI
+responsiveness baseline is accepted. AW-065 manual WT rows are **formal exceptions, not PASS**,
+tracked by #120.

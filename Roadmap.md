@@ -32,8 +32,8 @@ The reviewed plan index is
 [#82 AW-054](https://github.com/SergeyGer/AetherWorkspace/issues/82) clean bundle startup gate — automated smoke gate in release workflow (closes on v1.1.0 run) ·
 [#83 AW-055](https://github.com/SergeyGer/AetherWorkspace/issues/83) local capture harness — ✅ delivered/validated ·
 [#84 AW-056](https://github.com/SergeyGer/AetherWorkspace/issues/84) media pipeline/README hero — ✅ delivered/validated ·
-[#93 AW-065](https://github.com/SergeyGer/AetherWorkspace/issues/93) WT-04/WT-05 matrix (gap G-04) — ledger/exporter ready; physical run pending ·
-[#94 AW-066](https://github.com/SergeyGer/AetherWorkspace/issues/94) UI responsiveness (gap G-06) — telemetry/100-cycle runner ready; physical report pending
+[#93 AW-065](https://github.com/SergeyGer/AetherWorkspace/issues/93) WT-04/WT-05 matrix (gap G-04) — ✅ automated PASS; manual rows are formal exceptions (#120) ·
+[#94 AW-066](https://github.com/SergeyGer/AetherWorkspace/issues/94) UI responsiveness (gap G-06) — ✅ 100-cycle physical report accepted
 
 **v1.2 — Heterogeneous UI:**
 [#85 AW-057](https://github.com/SergeyGer/AetherWorkspace/issues/85) WebView2 Chart app ·
