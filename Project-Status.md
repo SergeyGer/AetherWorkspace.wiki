@@ -48,6 +48,12 @@ The primary Track B demo is validated on the physical reference laptop and the 1
 responsiveness baseline is accepted. AW-065 manual WT rows are **formal exceptions, not PASS**,
 tracked by #120.
 
+## Released: v1.1.1 (2026-11-18)
+
+Presentation patch published: narrated English hero published on YouTube (https://youtu.be/CFJJZX-QcnU),
+clean capture rebuild with non-overlapping captions, final-state social preview, YouTube link added to
+README and evidence. Release assets verified **VERIFY PASS**; no runtime/contract changes from v1.1.0.
+
 ## Released: v1.1.0 (2026-11-18)
 
 `v1.1.0` is published and fully verified. The narrated English hero and final-state social preview

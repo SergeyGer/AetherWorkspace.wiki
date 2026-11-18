@@ -2,7 +2,7 @@
 
 ## Narrated hero (2026-11-18)
 
-The published hero is an **English narrated** derivative of the clean capture: a social-preview intro,
+The published hero is an **English narrated** derivative (YouTube: https://youtu.be/CFJJZX-QcnU) of the clean capture: a social-preview intro,
 continuous synthetic professional voiceover (audience/problem → workflow → ticker/safety → GitHub
 link), 1-second crossfades, and a final GitHub URL/QR card. Duration 93.37 s; AAC 48 kHz; synthetic
 Edge neural TTS (no human voice claimed). The clean capture was rebuilt from the same raw recording
