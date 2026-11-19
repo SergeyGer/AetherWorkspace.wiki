@@ -37,7 +37,9 @@ overlap.
   local preflight, capture, failure codes and privacy rules.
 - [Execution plan v1.1–v1.5](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/planning/v1.1-v1.5-execution-plan.md).
 - [Demo tooling](https://github.com/SergeyGer/AetherWorkspace/blob/main/tools/demo/README.md) —
-  approved-SHA preparation, OBS control, Track A/B capture, FFmpeg build and validation.
+  approved-SHA preparation, OBS control, V151/Track A/B capture, FFmpeg build and validation.
+- [v1.5.1 video runbook](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/demo/v1.5.1-video-runbook.md) —
+  AI Command Center / WebView2 hero scene and publication gate.
 
 ## Production rules
 
