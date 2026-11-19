@@ -1,8 +1,8 @@
 # Project status and releases
 
 AetherWorkspace is a **.NET 10 reference implementation** for local-first, policy-governed desktop
-automation. All planned milestones **M0 through v1.5** are complete and their GitHub Issues and
-milestones are closed. The latest release is **v1.5.0**.
+automation. All planned milestones **M0 through v1.5.1** are complete and their GitHub Issues and
+milestones are closed. The latest release is **v1.5.1**.
 
 This page is the authoritative summary. Detailed automated evidence lives in the repository
 tests/scripts; physical-desktop evidence is linked from
@@ -10,23 +10,20 @@ tests/scripts; physical-desktop evidence is linked from
 
 ## Current status
 
-- **Release:** [v1.5.0](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.5.0), cumulative
-  v1.2–v1.5; assets verified with `VERIFY PASS` and packaged-bundle smoke.
-- **Milestones:** v1.1–v1.5 released; no open milestone issues.
-- **Physical gate:** trust / reference-full / WT-ledger / UI responsiveness PASS on the reference
-  Windows 11 laptop; desktop E2E includes the real WebView2 bridge and fallback tests.
-- **Next release:** **v1.5.1 Workspace UX & AI Command Center** — application
-  selection/lifecycle, Preferred/Strict whole-plan scope, AI Command Center, local instruction
-  templates and WPF+WebView2 preset.
-  - Physical Windows 11 R1 gate: **PASS** (`physical-gate-20261119-105654`, 616/616 automated tests,
-    100-cycle UI zero threshold violations).
-  - Video: first V151 render was **rejected at human review** (burned captions, Shell covering
-    subordinate windows, instant instruction). Demo tooling now writes progressive typing, minimizes
-    the Shell and arranges all three windows side-by-side, and builds caption-free with a reviewed
-    synthetic voiceover; a **new capture is pending**.
-  - Release is not tagged and final media is not approved. Evidence:
-    [R1 gate](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-19-v1.5.1-r1-gate.md)
-    · [video runbook](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/demo/v1.5.1-video-runbook.md).
+- **Release:** [v1.5.1](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.5.1) —
+  Workspace UX & AI Command Center, on top of v1.5.0. All planned milestones are closed.
+- **Milestones:** v1.1–v1.5.1 released; no open milestone issues.
+- **Physical reference-full:** PASS on the reference Windows 11 laptop — 600 portable + 3 Windows UI
+  + 9 reference-desktop + 4 layout = **616/616** tests. Desktop E2E includes the real WebView2 bridge
+  and the v1.5.1 Command Center/WebView2 preset.
+- **UI responsiveness:** clean 100-cycle rerun PASS (command p50/p95/p99 3/10/14 ms, frame-p95
+  p50/p95/p99 0.43/1.88/6.43 ms, 0 long frames, no threshold violations). The combined final gate's
+  UI step failed in its session and is retained as failed evidence; it was not relabelled PASS.
+- **Video:** reviewed caption-free V151 hero with synthetic English voiceover, progressive instruction
+  typing and all three WPF/WebView2 windows visible through the VEGA→ORIN change. Media:
+  [MP4](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/demo-hero-v151.mp4) ·
+  [evidence](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-19-v1.5.1-final-gate.md).
+  YouTube/social publication awaits explicit operator approval.
 - **Accepted limitation:** five manual WT-05 rows are explicitly **won't test / accepted known
   limitations**, not PASS — see [Known limitations](Known-Limitations).
 - **Scope:** reference implementation, synthetic data and unsigned portable distribution only.
@@ -37,6 +34,7 @@ Newest first. Each GitHub release contains the evidence/notes snapshot described
 
 | Version | Scope | Verification |
 |---|---|---|
+| [v1.5.1](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.5.1) | Workspace UX & AI Command Center: application selection/lifecycle, Preferred/Strict plan scope, AI Command Center, local templates, WPF+WebView2 preset, reviewed V151 hero | CI all lanes; physical reference-full 616/616; clean 100-cycle UI PASS; video build/validation + human review PASS |
 | [v1.5.0](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.5.0) | Cumulative v1.2–v1.5: WebView2 heterogeneous UI, hybrid-AI provider config/local profile/gold-corpus evaluation, privacy-gateway rejection, extension decisions | CI all lanes; physical Windows 11 gate PASS; packaged smoke; full-asset `VERIFY PASS` |
 | [v1.1.1](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.1.1) | Narrated English hero, clean capture/captions, final-state social preview, YouTube publication | CI; media hashes/validation; full-asset `VERIFY PASS` |
 | [v1.1.0](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.1.0) | Demo-ready: Track A/B hero, capture/media pipeline, demo layout/process evidence, measurement evidence | CI; physical Windows 11 gate and demo gate; full-asset `VERIFY PASS` |
@@ -73,6 +71,7 @@ Newest first. Each GitHub release contains the evidence/notes snapshot described
 | v1.3 Hybrid AI | Released | Per-capability providers, local profile/credentials, 120-command gold corpus and live evaluation |
 | v1.4 Privacy gateway | Released | Sanitized `INTERNAL` cloud routing rejected (`ADR-011`); PUBLIC-only preserved |
 | v1.5 Extensions | Released | Electron adapter NO-GO (`ADR-012`); bounded FDC3 subset kept (`ADR-013`) |
+| v1.5.1 Workspace UX & AI Command Center | Released | Command Center, trusted selection/lifecycle, local templates, WebView2 preset, reviewed V151 hero |
 
 ## Quality gates and evidence
 

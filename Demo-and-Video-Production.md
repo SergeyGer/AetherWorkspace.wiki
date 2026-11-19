@@ -4,9 +4,21 @@ The published demo is produced locally on the physical Windows 11 reference lapt
 Linux engineering plane authors code, tests, scripts and Issue/Wiki updates but has no desktop or
 screen-capture access.
 
-## Narrated hero
+## v1.5.1 hero
 
-The published hero is an **English narrated** video of the clean capture: social-preview intro,
+The current hero is the **V151 AI Command Center** capture: progressive instruction typing, strict
+application scope, WPF + independent WebView2 execution, and a continuous synthetic English
+voiceover. It is **caption-free**; the Shell is minimized after the workflow so all three windows are
+fully visible for the ticker/context change. The earlier v1.1 Track B narrated YouTube hero remains
+historical.
+
+- [v1.5.1 MP4](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/demo-hero-v151.mp4) ·
+  [final gate/video evidence](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-19-v1.5.1-final-gate.md)
+- [Narration script](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/demo/narration-script-v151.md)
+
+## v1.1 narrated hero (historical)
+
+The v1.1 narrated hero is an **English narrated** video of the Track B capture: social-preview intro,
 continuous synthetic professional voiceover (audience/problem → workflow → ticker/safety → GitHub
 link), crossfades, and a final GitHub URL/QR card. Synthetic Edge neural TTS is used; no human voice
 is claimed. Captions were rebuilt from the same raw recording with scene clamping so they do not

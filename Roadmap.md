@@ -5,20 +5,6 @@ with acceptance criteria; a milestone closes only when its required issues close
 The reviewed execution plan is
 [`docs/planning/v1.1-v1.5-execution-plan.md`](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/planning/v1.1-v1.5-execution-plan.md).
 
-## In progress
-
-| Milestone | Issues | Scope |
-|---|---|---|
-| v1.5.1 Workspace UX & AI Command Center | #137–#144 | Application catalog/select panel, launch coordinator and lifecycle controls, trusted Preferred/Strict whole-plan scope, AI Command Center editor/phase provenance, saved local instruction templates, WPF+WebView2 demo preset, Windows R1 regression/video gate |
-
-Execution plan: [`docs/planning/v1.5.1-ux-execution-plan.md`](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/planning/v1.5.1-ux-execution-plan.md).
-Nothing in this milestone is PASS until its tests/evidence are committed; physical/video gates remain operator-owned.
-
-**Status:** implementation and physical Windows 11 R1 gate **PASS** (616/616 tests, zero UI
-threshold violations). The first V151 video was rejected at human review; revised caption-free
-voiceover/video capture is pending, so the milestone remains open. Evidence:
-[R1 gate](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-19-v1.5.1-r1-gate.md).
-
 ## Completed milestones
 
 | Milestone | Issues | Outcome |
@@ -36,6 +22,7 @@ voiceover/video capture is pending, so the milestone remains open. Evidence:
 | v1.3 Hybrid AI | AW-059, AW-060, AW-067 | Per-capability providers, local profile/credentials, gold-corpus evaluation |
 | v1.4 Privacy gateway | AW-061, AW-062 | Sanitized INTERNAL cloud routing rejected; PUBLIC-only enforced |
 | v1.5 Extensions | AW-063, AW-064 | Electron adapter NO-GO; bounded FDC3 subset kept |
+| v1.5.1 Workspace UX & AI Command Center | AW-069…AW-076 | Command Center, application selection/lifecycle, Preferred/Strict scope, local templates, WPF+WebView2 preset, reviewed V151 hero |
 
 ## v1.1–v1.5 outcomes
 

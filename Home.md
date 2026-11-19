@@ -25,20 +25,22 @@ conformance, PII or performance guarantees. Detailed status and evidence live he
 
 ## Current state
 
-- **Latest release:** [v1.5.0](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.5.0)
-  — cumulative v1.2–v1.5 milestone release. All planned GitHub Issues and milestones are closed.
+- **Latest release:** [v1.5.1](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.5.1)
+  — Workspace UX & AI Command Center. All planned GitHub Issues and milestones are closed.
 - **Implemented:** WPF shell + three independent WPF samples; independent WebView2 chart host with
   a strict typed-context bridge; deterministic Windows named-pipe workflow; durable multi-monitor
   layouts; Live Inspector and sanitized diagnostics; review-only contract studio; provider-agnostic
   hybrid-AI routing with a supported local profile and gold-corpus evaluation.
 - **Physical evidence:** Windows 11 reference-desktop release-full gates, WT layout suites, UI
   responsiveness and packaged-bundle smoke are recorded in the repository evidence.
-- **Next release:** **v1.5.1 Workspace UX & AI Command Center** — physical Windows 11 R1 gate
-  **PASS** (616/616 tests; 100-cycle UI with zero threshold violations). The first V151 video was
-  rejected at human review (burned captions, Shell covering windows, instant instruction); a revised
-  caption-free voiceover capture is pending, so v1.5.1 is **not released and final media is not
-  approved**. Evidence:
-  [R1 gate](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-19-v1.5.1-r1-gate.md).
+- **v1.5.1 UX:** AI Command Center with local instruction templates, trusted Preferred/Strict
+  application selection and lifecycle controls, WPF+WebView2 demo preset, and a reviewed
+  caption-free V151 hero with synthetic English voiceover.
+- **Verification:** physical reference-full **616/616 PASS**; clean 100-cycle UI rerun PASS with zero
+  threshold violations. The combined final gate's UI step failed in that session and is retained as
+  failed evidence, not relabelled PASS. Video build/validation PASS and human review PASS.
+  Evidence:
+  [final gate/video](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-19-v1.5.1-final-gate.md).
 - **Accepted limitation:** five manual WT-05 rows are explicitly **won't test / accepted known
   limitations**, not PASS (see [Known limitations](Known-Limitations)).
 - **Docking:** AW-030 is not planned; top-level window arrangement remains the supported path.
