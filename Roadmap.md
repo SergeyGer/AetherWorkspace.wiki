@@ -113,6 +113,16 @@ The v1.4 privacy-gateway gate is closed as a **rejection** (#89/#90): ADR-011 ke
 hard-disables the latent sanitized-INTERNAL branch, keeps the token vault local-only and proves
 default denial/zero external attempts. No zero-leak/PII/tokenization claim is made.
 
+## Released: v1.5.0 (2026-11-19)
+
+Cumulative v1.2–v1.5 release published: Windows x64 desktop bundle, headless binaries, source, SPDX
+SBOM and checksums; packaged smoke PASS (6 steps, 0 leaks) and independent full-asset verification
+**VERIFY PASS** (SPDX 65 packages). Physical v1.2 gate PASS on approved SHA `85e5466` (portable
+590/590, Windows UI 3/3, desktop E2E 8/8 including WebView2 bridge/fallback, layout05 4/4; UI 100
+cycles 0 threshold violations). Local profile measured on a fresh Linux host; live OpenAI evaluation
+98.75% plan / 100% denial. The only remaining follow-up is #120 (manual WT-05 matrix formal
+exceptions).
+
 ## v1.5 progress
 
 Both extension evaluations are closed as explicit scope decisions: Electron adapter **NO-GO**

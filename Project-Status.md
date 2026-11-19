@@ -48,6 +48,13 @@ The primary Track B demo is validated on the physical reference laptop and the 1
 responsiveness baseline is accepted. AW-065 manual WT rows are **formal exceptions, not PASS**,
 tracked by #120.
 
+## Released: v1.5.0 (2026-11-19)
+
+All planned v1.2–v1.5 issues are closed and the cumulative release is published and verified. v1.2
+physical gate PASS (`85e5466`, desktop E2E 8/8 incl. WebView2); v1.3 provider config + live/local
+evaluation + local profile; v1.4 ADR-011 privacy rejection; v1.5 ADR-012/013 extension decisions.
+Remaining follow-up: #120 manual WT matrix (formal exceptions from v1.1).
+
 ## v1.5 closed — extension decisions (2026-11-18)
 
 Electron adapter NO-GO (ADR-012) and no broader FDC3 surface (ADR-013), with measured footprint and
