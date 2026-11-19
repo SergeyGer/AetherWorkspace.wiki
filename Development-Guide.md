@@ -9,7 +9,7 @@
 
 ```bash
 dotnet build AetherWorkspace.slnx -c Release   # warnings are errors
-dotnet test  AetherWorkspace.slnx -c Release   # 354 tests incl. multi-process E2E, fault injection and FDC3 contracts
+dotnet test  AetherWorkspace.slnx -c Release   # current suite incl. multi-process E2E, fault injection, FDC3 and evaluation contracts
 ./scripts/demo.sh                              # reference workflow demo (Linux/headless)
 ./scripts/verify.sh                            # build + tests + demo
 pwsh ./scripts/demo.ps1                        # Windows named-pipe demo
@@ -49,10 +49,10 @@ dotnet build tests/Aether.Shell.UiTests/Aether.Shell.UiTests.csproj -c Release
 dotnet test  tests/Aether.Shell.UiTests/Aether.Shell.UiTests.csproj -c Release --no-build
 ```
 
-## v1.1–v1.5 execution
+## Delivered scope
 
-The next milestones (demo-ready hero, heterogeneous UI, hybrid AI, privacy gateway, extensions) are
-tracked in the [Roadmap](Roadmap) and the
+All milestone v0.1–v1.5 work is delivered; see the [Roadmap](Roadmap) and
 [execution plan](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/planning/v1.1-v1.5-execution-plan.md).
-Local Windows demo capture is documented in the
-[Windows 11 Demo Capture Runbook](Windows-11-Demo-Capture-Runbook).
+The current tree includes the WebView2 chart host/bridge, hybrid-AI provider configuration and
+evaluation tooling, and the privacy-gateway/extension decisions. Local Windows demo capture is
+documented in the [Windows 11 Demo Capture Runbook](Windows-11-Demo-Capture-Runbook).

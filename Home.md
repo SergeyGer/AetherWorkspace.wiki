@@ -1,14 +1,14 @@
 # AetherWorkspace Wiki
 
-AetherWorkspace is an independent, vendor-neutral **reference implementation** of a local-only
-desktop interoperability workspace: a policy-aware AI planner proposes a versioned `ActionPlan`,
-a deterministic executor validates/authorizes every step, and a local broker drives independent
-synthetic desktop applications over authenticated local IPC (gRPC over Windows named pipes,
-Unix domain sockets on Linux dev/CI).
+AetherWorkspace is an independent, vendor-neutral **.NET 10 reference implementation** of a
+local-first desktop interoperability workspace. A policy-aware planner proposes a versioned
+`ActionPlan`; a deterministic executor validates and authorizes every step; a local broker drives
+independent desktop applications over authenticated local IPC (gRPC over Windows named pipes;
+Unix sockets on Linux dev/CI).
 
-All data is **synthetic**. This is not production software and makes no compliance, conformance
-or performance guarantees. Detailed status, evidence and technical reference live here; the
-[README](https://github.com/SergeyGer/AetherWorkspace/blob/main/README.md) stays intentionally brief.
+All data is **synthetic**. This is not production software and makes no compliance, FDC3
+conformance, PII or performance guarantees. Detailed status and evidence live here; the
+[README](https://github.com/SergeyGer/AetherWorkspace/blob/main/README.md) stays brief.
 
 ## Where to go next
 
@@ -21,21 +21,27 @@ or performance guarantees. Detailed status, evidence and technical reference liv
 | Work on the code | [Development guide](Development-Guide) |
 | Test on physical Windows 11 | [Testing strategy – Windows 11](Testing-Strategy-Windows11) |
 | Track release readiness | [Roadmap](Roadmap) · [Release criteria](Release-Criteria) |
-| Follow the v1.1 demo work | [Demo & Video Production](Demo-and-Video-Production) · [Capture Runbook](Windows-11-Demo-Capture-Runbook) |
+| See how the demo was produced | [Demo & Video Production](Demo-and-Video-Production) · [Capture Runbook](Windows-11-Demo-Capture-Runbook) |
 
 ## Current state
 
-- **Released:** v0.1.0 … **v1.0.2** (v1.0.0 reproducible reference release; v1.0.1 corrective: Windows desktop bundle, evidence governance, docs; v1.0.2: packaged self-test/diagnostics and clean-machine desktop verification) (v0.5.0 = durable layouts/Live Inspector/diagnostics,
-  v0.6.0 = review-only developer contract studio).
-- **Current:** v1.0.2 packaged-desktop verification release; **v1.1–v1.5 execution started** (demo-ready hero, WebView2, hybrid AI, privacy gateway, extensions) — issues AW-047…AW-067 with milestones.
-- **Demo:** [Demo & Video Production](Demo-and-Video-Production) · [Windows 11 Capture Runbook](Windows-11-Demo-Capture-Runbook)
-- **Quality gates:** required Linux + Windows + WPF-UI CI checks, branch protection, and a physical
-  Windows 11 reference-desktop lane. Current physical release-run evidence: **491 passed / 0 failed**.
-- **Docking:** AW-030 not planned (no go decision); top-level window arrangement remains supported.
+- **Latest release:** [v1.5.0](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.5.0)
+  — cumulative v1.2–v1.5 milestone release. All planned GitHub Issues and milestones are closed.
+- **Implemented:** WPF shell + three independent WPF samples; independent WebView2 chart host with
+  a strict typed-context bridge; deterministic Windows named-pipe workflow; durable multi-monitor
+  layouts; Live Inspector and sanitized diagnostics; review-only contract studio; provider-agnostic
+  hybrid-AI routing with a supported local profile and gold-corpus evaluation.
+- **Physical evidence:** Windows 11 reference-desktop release-full gates, WT layout suites, UI
+  responsiveness and packaged-bundle smoke are recorded in the repository evidence.
+- **Accepted limitation:** five manual WT-05 rows are explicitly **won't test / accepted known
+  limitations**, not PASS (see [Known limitations](Known-Limitations)).
+- **Docking:** AW-030 is not planned; top-level window arrangement remains the supported path.
 
 ## Ground rules
 
 - Synthetic data only; no real financial/personal data and no credentials in the repository.
 - AI output is an untrusted proposal; validation/authorization/execution are deterministic.
-- Cloud is denied by default; `RESTRICTED`/`UNKNOWN` data never reaches a cloud provider.
-- No network listener, no telemetry egress by default; diagnostics export is local and sanitized.
+- Cloud is denied by default; `RESTRICTED`/`UNKNOWN` data never reaches a cloud provider, and
+  sanitized `INTERNAL` cloud routing is explicitly rejected (`ADR-011`).
+- No network listener and no telemetry egress by default; diagnostics export is local and sanitized.
+- FDC3 support is a declared bounded subset (`ADR-013`), not a conformance claim.

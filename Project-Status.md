@@ -1,97 +1,84 @@
-# Project status and evidence
+# Project status and releases
 
-Authoritative, versioned status for AetherWorkspace. Detailed automated evidence lives in the
-repository tests/scripts; physical-desktop evidence is summarized in the
-[Windows 11 testing strategy](Testing-Strategy-Windows11).
+AetherWorkspace is a **.NET 10 reference implementation** for local-first, policy-governed desktop
+automation. All planned milestones **M0 through v1.5** are complete and their GitHub Issues and
+milestones are closed. The latest release is **v1.5.0**.
 
-## Milestones
+This page is the authoritative summary. Detailed automated evidence lives in the repository
+tests/scripts; physical-desktop evidence is linked from
+[Testing strategy – Windows 11](Testing-Strategy-Windows11) and the repository evidence directory.
 
-| Milestone | Status | Evidence |
+## Current status
+
+- **Release:** [v1.5.0](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.5.0), cumulative
+  v1.2–v1.5; assets verified with `VERIFY PASS` and packaged-bundle smoke.
+- **Milestones:** v1.1–v1.5 released; no open milestone issues.
+- **Physical gate:** trust / reference-full / WT-ledger / UI responsiveness PASS on the reference
+  Windows 11 laptop; desktop E2E includes the real WebView2 bridge and fallback tests.
+- **Accepted limitation:** five manual WT-05 rows are explicitly **won't test / accepted known
+  limitations**, not PASS — see [Known limitations](Known-Limitations).
+- **Scope:** reference implementation, synthetic data and unsigned portable distribution only.
+
+## Release history
+
+Newest first. Each GitHub release contains the evidence/notes snapshot described on its release page.
+
+| Version | Scope | Verification |
 |---|---|---|
-| M0 feasibility & foundations (AW-001…AW-006) | **Complete** | Solution/CI skeleton, versioned Protobuf + JSON contracts, local transport prototype, deny-by-default policy, threat model/ADRs, benchmark harness |
-| v0.1.0 MVP (AW-007…AW-015) | **Complete** | One automated three-process synthetic workflow (launch/publish/arrange/summarize), authenticated sessions and capability checks, deterministic guarded executor, private local summary, denial and cloud-denial paths, 100-entry unsafe-plan corpus |
-| v0.2 reliability (AW-016…AW-020) | **Implemented for the tested scope** | bounded queues/FIFO/dedup + idempotent RPC retries, hang/kill/broker-disconnect fault injection, heartbeat + bounded restart, IPC benchmark baseline, offline mode with provider health, rotating/retained hash-chained audit |
-| v0.3 bounded FDC3 (AW-021…AW-024) | **Implemented for the declared subset** | `fdc3.instrument` + `fdc3.organization` contexts on `default` channel, provenance, bounded intents (`ViewInstrument`/`ViewAnalysis`/`ViewChart`), app-directory subset, official FDC3 3.0 JSON-Schema validation + deviation register, DACP interop with FINOS Sail (5/5 checks). No conformance claim |
-| v0.4 privacy, model routing, evidence (AW-025…AW-029) | **Complete** | classifier escalation, session token vault, capability-based model router/eval, OpenAI/Gemini/local provider smokes, Windows 11 R1 test infrastructure and physical `release-full` evidence |
-| v0.5 durable layouts, Inspector, diagnostics (AW-031…AW-033) | **Released (v0.5.0)** | strict workspace-layout model/planner + atomic store, Save/Restore RPC with capabilities/audit, Windows display topology (device/work-area/DPI), WT-05 layout suite (`layout05`) in CI + reference orchestrator; physical dual-monitor run PASS (484/484 at that increment, later 491/491 release run); WPF Live Inspector timeline; sanitized local diagnostics export (no telemetry) |
-| v0.6 contract studio (AW-034…AW-035) | **Released (v0.6.0)** | review-only bounded draft generators (registry/proto/schema), untrusted staging envelopes, CLI generate/review/apply `--confirm`, validation gate with breaking-change classification + forbidden paths; contracts suite 63/63; Windows CLI smoke |
-| v1.0 reproducible release (AW-036…AW-038) | **Released (v1.0.0), corrective v1.0.1** | AW-036 release-verification script + reproducibility guide (verified v0.6.0 assets: VERIFY PASS, SPDX-2.2, 64 packages); final documentation/narrated demo and acceptance gate pending |
-| v1.0.2 packaged-desktop diagnostics/verification | **Released (clean-machine verified)** | Windows bundle self-test + diagnostics collector; WPF sample heartbeat/diagnostics; real-WPF-sample CI regression (WT-04-09). Clean-machine: assets VERIFY PASS, self-test 6/6 steps, GUI 6/6 Succeeded with three open WPF windows — G-01/G-11 closed |
-| v1.0.1 corrective release (post-v1.0 gap assessment) | **Released** | Windows x64 WPF desktop bundle in releases (Shell + 3 WPF apps + broker + launcher), docs reconciliation, R1 provenance record, machine-readable acceptance manifest; remaining findings explicitly dispositioned (PUBLIC-only cloud ADR-009, template-based studio ADR-010, planned v1.1 gaps) |
-| AW-030 owned-window docking | **Not planned** | no go decision from the feasibility spike; top-level arrangement remains the supported path |
+| [v1.5.0](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.5.0) | Cumulative v1.2–v1.5: WebView2 heterogeneous UI, hybrid-AI provider config/local profile/gold-corpus evaluation, privacy-gateway rejection, extension decisions | CI all lanes; physical Windows 11 gate PASS; packaged smoke; full-asset `VERIFY PASS` |
+| [v1.1.1](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.1.1) | Narrated English hero, clean capture/captions, final-state social preview, YouTube publication | CI; media hashes/validation; full-asset `VERIFY PASS` |
+| [v1.1.0](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.1.0) | Demo-ready: Track A/B hero, capture/media pipeline, demo layout/process evidence, measurement evidence | CI; physical Windows 11 gate and demo gate; full-asset `VERIFY PASS` |
+| [v1.0.2](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.0.2) | Packaged-desktop self-test and diagnostics; clean-machine verification | Full-asset `VERIFY PASS`; packaged smoke |
+| [v1.0.1](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.0.1) | Corrective release: Windows desktop bundle, evidence governance, docs/ADR scope decisions | CI; full-asset `VERIFY PASS` |
+| [v1.0.0](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.0.0) | Reproducible reference release; acceptance/evidence packaging | CI; physical Windows 11 gate; full-asset `VERIFY PASS` |
+| [v0.6.0](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v0.6.0) | Review-only contract studio | CI; contracts tests; release verification |
+| [v0.5.0](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v0.5.0) | Durable multi-monitor layouts, Live Inspector, sanitized diagnostics | CI; physical dual-monitor layout evidence |
+| [v0.4.4](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v0.4.4) | Restore TRX aggregation helper | CI; verification |
+| [v0.4.3](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v0.4.3) | Deterministic per-project test evidence | CI; verification |
+| [v0.4.2](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v0.4.2) | TRX evidence de-duplication and control-run record | CI; verification |
+| [v0.4.1](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v0.4.1) | Physical Windows 11 R1 evidence and harness counter fix | CI; physical evidence |
+| [v0.4.0](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v0.4.0) | Privacy, model routing/evaluation, Windows 11 test infrastructure | CI; physical R1 evidence |
+| [v0.3.2](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v0.3.2) | DACP runtime interop increment with FINOS Sail | CI; interop report |
+| [v0.3.1](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v0.3.1) | External FDC3 interop increment | CI; interop report |
+| [v0.3.0](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v0.3.0) | Bounded FDC3 contexts/intents and DACP interop | CI; official-schema validation; no conformance claim |
+| [v0.2.0](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v0.2.0) | Reliability: queues/dedupe, fault injection, heartbeat/restart, audit, benchmarks | CI; test evidence |
+| [v0.1.0](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v0.1.0) | MVP vertical slice: three-process workflow, guarded executor, policy denials | CI; headless E2E |
 
-## Quality gates
+## Milestone history
 
-- **Required CI checks:** Linux build/tests/headless demo; Windows build/tests/named-pipe demo; Windows WPF UI automation (FlaUI). Branch protection requires a PR, those checks and no force-push.
-- **Local reference-desktop lane (R1):** physical Windows 11 laptop runs `release-full`/`daily-smoke` profiles with an approved 40-hex SHA and deterministic per-project TRX counters.
-- **Evidence rules:** no machine/user names or screenshots in the repository; raw logs stay local and are sanitized into `docs/testing/evidence/`.
-- **Test totals (current):** portable suite grows with each feature; see repository test output and release notes for the versioned counters. v0.5.0 physical release run: **491 passed / 0 failed**.
+| Milestone | Status | Summary |
+|---|---|---|
+| M0 foundations | Complete | Contracts, broker, threat model/ADRs, benchmarks, CI |
+| v0.1.0 MVP | Released | Three-process synthetic workflow, guarded executor, policy denials, E2E |
+| v0.2.0 reliability | Released | Bounded queues/dedupe, fault injection, heartbeat/restart, audit, benchmarks |
+| v0.3.0 bounded FDC3 | Released | Declared subset, provenance, bounded intents, schema validation + DACP interop; no conformance claim |
+| v0.4.0 privacy/model routing | Released | Classifier escalation, egress gateway, model router, Windows 11 R1 infrastructure |
+| v0.5.0 layouts/Inspector | Released | Durable layouts, Live Inspector, sanitized diagnostics |
+| v0.6.0 contract studio | Released | Review-only template drafts and validation gate |
+| v1.0.0–v1.0.2 | Released | Reproducible release, Windows desktop bundle, diagnostics/self-test, clean-machine verification |
+| v1.1.0/v1.1.1 Demo-ready | Released | Narrated Track A/B hero, local capture/media pipeline, physical gates, measurement evidence |
+| v1.2 Heterogeneous UI | Released | Independent WebView2 chart host + strict typed-context bridge, runtime fallback, physical E2E |
+| v1.3 Hybrid AI | Released | Per-capability providers, local profile/credentials, 120-command gold corpus and live evaluation |
+| v1.4 Privacy gateway | Released | Sanitized `INTERNAL` cloud routing rejected (`ADR-011`); PUBLIC-only preserved |
+| v1.5 Extensions | Released | Electron adapter NO-GO (`ADR-012`); bounded FDC3 subset kept (`ADR-013`) |
 
-## Releases
+## Quality gates and evidence
 
-Tags `v0.1.0` … `v0.6.0` publish portable binaries, source snapshot, SPDX SBOM and
-`SHA256SUMS`; verify with [Verify-Release.ps1](../tools/release/Verify-Release.ps1) as
-described in the reproducibility guide. Release notes summarize scope, evidence and known
-boundaries. The latest desktop-milestone evidence remains the v0.5.0 dual-monitor run.
+- **Required CI:** Linux build/tests/headless; Windows build/tests/named-pipe demo; Windows WPF UI
+  automation (FlaUI/desktop E2E); CodeQL.
+- **Physical reference desktop:** approved-SHA release-full runs with per-project TRX evidence;
+  latest v1.5.0 gate passed physical Windows 11 gate.
+- **Packaged distribution:** Windows desktop bundle/headless/source/SBOM/checksums; packaged smoke
+  and independent `VERIFY PASS`.
+- **Accepted limitation:** the WT-05 manual rows above remain not PASS; the risk is accepted and all
+  automated/interop evidence remains in the repository.
 
-## Links
+## Evidence and docs
 
-- [v1.0.2 clean-machine evidence](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-16-windows11-v1.0.2-desktop-bundle.md)
-- [Gap-assessment response and dispositions](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/audit/2026-11-16-gap-assessment-response.md)
 - [Implementation status (repository mapping)](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/IMPLEMENTATION_STATUS.md)
-- [Windows 11 testing strategy](Testing-Strategy-Windows11)
-- [Repository layout](Repository-Layout) · [Known limitations](Known-Limitations)
-
-## v1.1 demo and measurements
-
-The primary Track B demo is validated on the physical reference laptop and the 100-cycle UI
-responsiveness baseline is accepted. AW-065 manual WT rows are **formal exceptions, not PASS**,
-tracked by #120.
-
-## Released: v1.5.0 (2026-11-19)
-
-All planned v1.2–v1.5 issues are closed and the cumulative release is published and verified. v1.2
-physical gate PASS (`85e5466`, desktop E2E 8/8 incl. WebView2); v1.3 provider config + live/local
-evaluation + local profile; v1.4 ADR-011 privacy rejection; v1.5 ADR-012/013 extension decisions.
-Remaining follow-up: #120 manual WT matrix (formal exceptions from v1.1).
-
-## v1.5 closed — extension decisions (2026-11-18)
-
-Electron adapter NO-GO (ADR-012) and no broader FDC3 surface (ADR-013), with measured footprint and
-rejection tests. v1.2/v1.3 code is merged; physical WebView2 gate and local-model measurement remain
-the only open evidence items before the cumulative release.
-
-## v1.4 closed — privacy gateway rejection (2026-11-18)
-
-ADR-011 rejects sanitized INTERNAL cloud routing for v1.x; cloud stays PUBLIC-only, the latent policy
-branch is hard-disabled and the token vault is local-only. #89/#90 closed with default-denial tests.
-
-## v1.3 in progress — hybrid AI (2026-11-18)
-
-Per-capability provider catalog, local planning route and credential lifecycle (#87/#95 closed;
-local profile measured on a fresh Linux host: 4.9 GB RSS, ~23.5 s latency, limited scope), plus the
-120-item gold corpus and live gpt-4o-mini evaluation (#88 closed: 98.75% plan / 100% denial,
-measured TTFT). Only the v1.2 physical WebView2 gate remains before the cumulative release.
-
-## v1.2 in progress — WebView2 bridge (2026-11-18)
-
-Merged on `f984953`: independent WebView2 chart host (`sample.chart.webview2`), strict
-host→JavaScript typed-context bridge for NRST/VEGA/ORIN, JS render acknowledgements, runtime
-fallback, packaging/CI wiring and Windows E2E tests. Required CI is green; physical Windows 11
-reference evidence and issue closure follow the operator gate.
-
-## Released: v1.1.1 (2026-11-18)
-
-Presentation patch published: narrated English hero published on YouTube (https://youtu.be/CFJJZX-QcnU),
-clean capture rebuild with non-overlapping captions, final-state social preview, YouTube link added to
-README and evidence. Release assets verified **VERIFY PASS**; no runtime/contract changes from v1.1.0.
-
-## Released: v1.1.0 (2026-11-18)
-
-`v1.1.0` is published and fully verified. The narrated English hero and final-state social preview
-are on `main` as a presentation patch; **v1.1.1** follows operator review of the final media.
-
-`v1.1.0` is published with Windows x64 desktop/headless/source/SBOM/checksums assets; packaged
-bundle smoke PASS and independent full-asset verification returned **VERIFY PASS**. The clean
-Track B hero capture, UI responsiveness baseline and WT formal exceptions are linked from the
-Roadmap. The documented formal exceptions remain unverified and tracked by #120.
+- [Testing strategy – Windows 11](Testing-Strategy-Windows11)
+- [Known limitations](Known-Limitations)
+- [Architecture](Architecture) · [Decision log](Decision-Log) · [Repository layout](Repository-Layout)
+- [Releases](https://github.com/SergeyGer/AetherWorkspace/releases) ·
+  [Issues](https://github.com/SergeyGer/AetherWorkspace/issues?q=is%3Aissue) ·
+  [Milestones](https://github.com/SergeyGer/AetherWorkspace/milestones?state=closed)

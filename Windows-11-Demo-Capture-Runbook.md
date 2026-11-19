@@ -1,7 +1,8 @@
 # Windows 11 Demo Capture Runbook
 
-Local-only production workflow for the v1.1 hero demo. **DeepSeek Harness runs on Hetzner Linux and
-cannot operate the Windows desktop, OBS or FFmpeg remotely.**
+Local-only production workflow used for the delivered narrated hero and future demo recaptures.
+**DeepSeek Harness runs on Hetzner Linux and cannot operate the Windows desktop, OBS or FFmpeg
+remotely.**
 
 ## Prerequisites (local laptop)
 
@@ -35,5 +36,5 @@ No inbound remote-control service, no unattended unlock/RDP/self-hosted runner o
 credentials, personal notifications or full-desktop screenshots in published evidence. OBS
 WebSocket auth stays local and is never committed.
 
-Implementation work: [#83 AW-055](https://github.com/SergeyGer/AetherWorkspace/issues/83) capture
-harness and [#84 AW-056](https://github.com/SergeyGer/AetherWorkspace/issues/84) media pipeline.
+The capture harness/media pipeline are implemented under `tools/demo/`; the published hero is linked
+from [Demo & Video Production](Demo-and-Video-Production).
