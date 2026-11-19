@@ -5,6 +5,15 @@ with acceptance criteria; a milestone closes only when its required issues close
 The reviewed execution plan is
 [`docs/planning/v1.1-v1.5-execution-plan.md`](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/planning/v1.1-v1.5-execution-plan.md).
 
+## In progress
+
+| Milestone | Issues | Scope |
+|---|---|---|
+| v1.5.1 Workspace UX & AI Command Center | #137–#144 | Application catalog/select panel, launch coordinator and lifecycle controls, trusted Preferred/Strict whole-plan scope, AI Command Center editor/phase provenance, saved local instruction templates, WPF+WebView2 demo preset, Windows R1 regression/video gate |
+
+Execution plan: [`docs/planning/v1.5.1-ux-execution-plan.md`](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/planning/v1.5.1-ux-execution-plan.md).
+Nothing in this milestone is PASS until its tests/evidence are committed; physical/video gates remain operator-owned.
+
 ## Completed milestones
 
 | Milestone | Issues | Outcome |

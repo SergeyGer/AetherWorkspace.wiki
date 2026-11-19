@@ -15,6 +15,7 @@
 | ADR-011 | Reject sanitized INTERNAL cloud routing for v1.x; hard-disable the latent policy branch | Accepted (mandatory) | [ADR-011](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/adr/ADR-011-reject-sanitized-internal-cloud-routing.md) |
 | ADR-012 | Electron adapter proof-of-concept: NO-GO for v1.x | Accepted | [ADR-012](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/adr/ADR-012-electron-adapter-no-go.md) |
 | ADR-013 | Keep the bounded FDC3 subset; reject broader channels/contexts/intents/directory surfaces | Accepted | [ADR-013](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/adr/ADR-013-no-broader-fdc3-surface.md) |
+| ADR-014 | Trusted launch-selection context adjacent to the untrusted plan; Strict whole-plan preflight | Accepted | [ADR-014](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/adr/ADR-014-trusted-launch-selection-context.md) |
 
 New architecture decisions that constrain future work should be added as ADRs in the repository and
 linked here.

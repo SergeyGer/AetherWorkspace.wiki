@@ -36,6 +36,15 @@ decisions: [ADR directory](https://github.com/SergeyGer/AetherWorkspace/blob/mai
 Full threat analysis:
 [docs/security/threat-model.md](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/security/threat-model.md).
 
+## v1.5.1 Workspace UX trust boundary
+
+The Shell loads selectable apps from the live broker snapshot and creates an immutable
+`LaunchSelectionContext` (Preferred/Strict, allowed app IDs, revision) **adjacent to** the untrusted
+`ActionPlan`. In Strict mode the orchestrator pre-authorized the complete plan before step 1; a
+disallowed `LaunchApp` returns `plan.selection.app_not_selected` with no broker side effects. The
+planner never sees or forges the selection. Manual Launch Selected/Stop/Restart still goes through
+the same allowlisted broker and capability checks; it is not an AI workflow. See ADR-014.
+
 ## Key invariants
 
 - No executable paths, shell commands or arbitrary URLs in the plan language.

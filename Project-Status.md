@@ -15,6 +15,10 @@ tests/scripts; physical-desktop evidence is linked from
 - **Milestones:** v1.1–v1.5 released; no open milestone issues.
 - **Physical gate:** trust / reference-full / WT-ledger / UI responsiveness PASS on the reference
   Windows 11 laptop; desktop E2E includes the real WebView2 bridge and fallback tests.
+- **In progress:** **v1.5.1 Workspace UX & AI Command Center** is being implemented on top of
+  v1.5.0 — application selection/lifecycle, Preferred/Strict whole-plan scope, AI Command Center and
+  local instruction templates. Tracked by milestone **v1.5.1** and issues #137–#144; not released and
+  no physical/video gate claimed yet.
 - **Accepted limitation:** five manual WT-05 rows are explicitly **won't test / accepted known
   limitations**, not PASS — see [Known limitations](Known-Limitations).
 - **Scope:** reference implementation, synthetic data and unsigned portable distribution only.
