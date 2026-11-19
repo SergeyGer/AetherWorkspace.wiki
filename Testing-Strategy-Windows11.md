@@ -45,6 +45,7 @@ Sanitized evidence (labels; URLs retain the repository artifact names):
   and the gate artifact directory;
 - [UI responsiveness baseline](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/ui-responsiveness.md);
 - [WT matrix](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/wt-matrix.md);
+- [v1.5.1 RC automated evidence](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/v1.5.1-rc-automated.md);
 - [v1.5.1 R1 gate runbook](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/v1.5.1-r1-gate.md);
 - [Packaged-bundle smoke evidence](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence).
 
