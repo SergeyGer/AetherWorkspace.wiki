@@ -15,13 +15,18 @@ tests/scripts; physical-desktop evidence is linked from
 - **Milestones:** v1.1–v1.5 released; no open milestone issues.
 - **Physical gate:** trust / reference-full / WT-ledger / UI responsiveness PASS on the reference
   Windows 11 laptop; desktop E2E includes the real WebView2 bridge and fallback tests.
-- **Release candidate frozen:** **v1.5.1 Workspace UX & AI Command Center** at
-  `e80075715288e401390434e6466e99436064625b` — application selection/lifecycle, Preferred/Strict
-  whole-plan scope, AI Command Center, local instruction templates and WPF+WebView2 preset.
-  Automated CI and 600 portable tests PASS; **physical Windows 11 R1 and V151 video remain pending**,
-  so the release is not tagged and no physical/video PASS is claimed. Evidence:
-  [RC automated snapshot](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/v1.5.1-rc-automated.md)
-  · [R1 gate runbook](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/v1.5.1-r1-gate.md).
+- **Next release:** **v1.5.1 Workspace UX & AI Command Center** — application
+  selection/lifecycle, Preferred/Strict whole-plan scope, AI Command Center, local instruction
+  templates and WPF+WebView2 preset.
+  - Physical Windows 11 R1 gate: **PASS** (`physical-gate-20261119-105654`, 616/616 automated tests,
+    100-cycle UI zero threshold violations).
+  - Video: first V151 render was **rejected at human review** (burned captions, Shell covering
+    subordinate windows, instant instruction). Demo tooling now writes progressive typing, minimizes
+    the Shell and arranges all three windows side-by-side, and builds caption-free with a reviewed
+    synthetic voiceover; a **new capture is pending**.
+  - Release is not tagged and final media is not approved. Evidence:
+    [R1 gate](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-19-v1.5.1-r1-gate.md)
+    · [video runbook](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/demo/v1.5.1-video-runbook.md).
 - **Accepted limitation:** five manual WT-05 rows are explicitly **won't test / accepted known
   limitations**, not PASS — see [Known limitations](Known-Limitations).
 - **Scope:** reference implementation, synthetic data and unsigned portable distribution only.

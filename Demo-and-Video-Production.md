@@ -39,7 +39,9 @@ overlap.
 - [Demo tooling](https://github.com/SergeyGer/AetherWorkspace/blob/main/tools/demo/README.md) —
   approved-SHA preparation, OBS control, V151/Track A/B capture, FFmpeg build and validation.
 - [v1.5.1 video runbook](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/demo/v1.5.1-video-runbook.md) —
-  AI Command Center / WebView2 hero scene and publication gate.
+  AI Command Center / WebView2 hero scene, caption-free voiceover and publication gate.
+- [V151 narration script](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/demo/narration-script-v151.md) —
+  synthetic English voiceover, no burned-in captions; first render rejected, revised capture pending.
 
 ## Production rules
 
