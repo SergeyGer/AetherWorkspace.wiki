@@ -23,6 +23,7 @@ The reviewed execution plan is
 | v1.4 Privacy gateway | AW-061, AW-062 | Sanitized INTERNAL cloud routing rejected; PUBLIC-only enforced |
 | v1.5 Extensions | AW-063, AW-064 | Electron adapter NO-GO; bounded FDC3 subset kept |
 | v1.5.1 Workspace UX & AI Command Center | AW-069…AW-076 | Command Center, application selection/lifecycle, Preferred/Strict scope, local templates, WPF+WebView2 preset, reviewed V151 hero |
+| v1.5.2 Hero presentation patch | — | Previous hero intro/outro cards and voiceover added to the reviewed V151 video; no runtime change |
 
 ## v1.1–v1.5 outcomes
 

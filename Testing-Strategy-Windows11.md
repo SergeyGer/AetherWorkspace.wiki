@@ -45,6 +45,7 @@ Sanitized evidence (labels; URLs retain the repository artifact names):
   and the gate artifact directory;
 - [UI responsiveness baseline](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/ui-responsiveness.md);
 - [WT matrix](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/wt-matrix.md);
+- [v1.5.2 hero intro/outro composition](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-19-v1.5.2-hero-intro-outro.md);
 - [v1.5.1 final gate + approved video](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-19-v1.5.1-final-gate.md);
 - [v1.5.1 earlier overall-PASS gate](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-19-v1.5.1-r1-gate.md);
 - [v1.5.1 R1 gate runbook](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/v1.5.1-r1-gate.md);

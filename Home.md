@@ -25,8 +25,10 @@ conformance, PII or performance guarantees. Detailed status and evidence live he
 
 ## Current state
 
-- **Latest release:** [v1.5.1](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.5.1)
-  — Workspace UX & AI Command Center. All planned GitHub Issues and milestones are closed.
+- **Latest release:** [v1.5.2](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.5.2)
+  — hero presentation patch (previous intro/outro added to the reviewed V151 video). Functional
+  release remains **v1.5.1 Workspace UX & AI Command Center**; all planned GitHub Issues and
+  milestones are closed.
 - **Implemented:** WPF shell + three independent WPF samples; independent WebView2 chart host with
   a strict typed-context bridge; deterministic Windows named-pipe workflow; durable multi-monitor
   layouts; Live Inspector and sanitized diagnostics; review-only contract studio; provider-agnostic
