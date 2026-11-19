@@ -23,10 +23,9 @@ tests/scripts; physical-desktop evidence is linked from
   UI step failed in its session and is retained as failed evidence; it was not relabelled PASS.
 - **Video:** reviewed caption-free V151 hero with synthetic English voiceover, progressive instruction
   typing and all three WPF/WebView2 windows visible through the VEGA→ORIN change. **v1.5.2** adds the
-  previous hero's intro/outro cards and voiceover. Media:
+  previous hero's intro/outro cards and voiceover. **Watch: [https://youtu.be/gYbkSSczabY](https://youtu.be/gYbkSSczabY)** · media:
   [MP4](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/demo-hero-v152.mp4) ·
   [composition evidence](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-19-v1.5.2-hero-intro-outro.md).
-  YouTube/social publication awaits explicit operator approval.
 - **Accepted limitation:** five manual WT-05 rows are explicitly **won't test / accepted known
   limitations**, not PASS — see [Known limitations](Known-Limitations).
 - **Scope:** reference implementation, synthetic data and unsigned portable distribution only.

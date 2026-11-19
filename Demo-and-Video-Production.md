@@ -4,7 +4,7 @@ The published demo is produced locally on the physical Windows 11 reference lapt
 Linux engineering plane authors code, tests, scripts and Issue/Wiki updates but has no desktop or
 screen-capture access.
 
-## v1.5.1 hero
+## v1.5.2 hero
 
 The current hero is the **V151 AI Command Center** capture: progressive instruction typing, strict
 application scope, WPF + independent WebView2 execution, and a continuous synthetic English
@@ -12,7 +12,8 @@ voiceover. It is **caption-free**; the Shell is minimized after the workflow so 
 fully visible for the ticker/context change. The earlier v1.1 Track B narrated YouTube hero remains
 historical.
 
-- [v1.5.2 MP4 with previous intro/outro](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/demo-hero-v152.mp4) ·
+- [Watch the v1.5.2 hero on YouTube](https://youtu.be/gYbkSSczabY) ·
+  [MP4 with previous intro/outro](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/demo-hero-v152.mp4) ·
   [composition evidence](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-19-v1.5.2-hero-intro-outro.md)
 - [v1.5.1 reviewed MP4](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/demo-hero-v151.mp4) ·
   [final gate/video evidence](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-11-19-v1.5.1-final-gate.md)

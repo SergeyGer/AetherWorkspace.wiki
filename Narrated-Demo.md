@@ -3,6 +3,7 @@
 A walkthrough of the reference workflow. All data is synthetic. Exact commands are in
 `docs/quickstart.md`; the local demo is reproducible with `./scripts/demo.sh` (Linux/headless) or
 `pwsh ./scripts/demo.ps1` (Windows named-pipe transport). A narrated English video is available at
+[youtu.be/gYbkSSczabY](https://youtu.be/gYbkSSczabY) (`v1.5.2` hero with previous intro/outro). The earlier v1.1 Track B narrated demo remains at
 [youtu.be/CFJJZX-QcnU](https://youtu.be/CFJJZX-QcnU).
 
 ## Story

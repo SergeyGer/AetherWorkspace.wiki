@@ -37,7 +37,8 @@ conformance, PII or performance guarantees. Detailed status and evidence live he
   responsiveness and packaged-bundle smoke are recorded in the repository evidence.
 - **v1.5.1 UX:** AI Command Center with local instruction templates, trusted Preferred/Strict
   application selection and lifecycle controls, WPF+WebView2 demo preset, and a reviewed
-  caption-free V151 hero with synthetic English voiceover.
+  caption-free V151 hero with synthetic English voiceover. The composed v1.5.2 hero is on
+  [YouTube](https://youtu.be/gYbkSSczabY).
 - **Verification:** physical reference-full **616/616 PASS**; clean 100-cycle UI rerun PASS with zero
   threshold violations. The combined final gate's UI step failed in that session and is retained as
   failed evidence, not relabelled PASS. Video build/validation PASS and human review PASS.
