@@ -33,9 +33,11 @@ conformance, PII or performance guarantees. Detailed status and evidence live he
   hybrid-AI routing with a supported local profile and gold-corpus evaluation.
 - **Physical evidence:** Windows 11 reference-desktop release-full gates, WT layout suites, UI
   responsiveness and packaged-bundle smoke are recorded in the repository evidence.
-- **Next release:** **v1.5.1 Workspace UX & AI Command Center** is in progress — application
-  selection/lifecycle, Preferred/Strict launch policy, AI Command Center and local templates,
-  tracked in GitHub issues #137–#144. Not yet released; no v1.5.1 PASS claims.
+- **Next release (RC frozen):** **v1.5.1 Workspace UX & AI Command Center** at
+  `e80075715288e401390434e6466e99436064625b`. Automated CI (Linux/Windows/WPF UI) and 600 portable
+  tests PASS; **physical Windows 11 R1 and V151 video are still pending**, so v1.5.1 is **not released
+  and not PASS-claimed**. Evidence:
+  [RC automated snapshot](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/v1.5.1-rc-automated.md).
 - **Accepted limitation:** five manual WT-05 rows are explicitly **won't test / accepted known
   limitations**, not PASS (see [Known limitations](Known-Limitations)).
 - **Docking:** AW-030 is not planned; top-level window arrangement remains the supported path.

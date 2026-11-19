@@ -15,10 +15,13 @@ tests/scripts; physical-desktop evidence is linked from
 - **Milestones:** v1.1–v1.5 released; no open milestone issues.
 - **Physical gate:** trust / reference-full / WT-ledger / UI responsiveness PASS on the reference
   Windows 11 laptop; desktop E2E includes the real WebView2 bridge and fallback tests.
-- **In progress:** **v1.5.1 Workspace UX & AI Command Center** is being implemented on top of
-  v1.5.0 — application selection/lifecycle, Preferred/Strict whole-plan scope, AI Command Center and
-  local instruction templates. Tracked by milestone **v1.5.1** and issues #137–#144; not released and
-  no physical/video gate claimed yet.
+- **Release candidate frozen:** **v1.5.1 Workspace UX & AI Command Center** at
+  `e80075715288e401390434e6466e99436064625b` — application selection/lifecycle, Preferred/Strict
+  whole-plan scope, AI Command Center, local instruction templates and WPF+WebView2 preset.
+  Automated CI and 600 portable tests PASS; **physical Windows 11 R1 and V151 video remain pending**,
+  so the release is not tagged and no physical/video PASS is claimed. Evidence:
+  [RC automated snapshot](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/v1.5.1-rc-automated.md)
+  · [R1 gate runbook](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/v1.5.1-r1-gate.md).
 - **Accepted limitation:** five manual WT-05 rows are explicitly **won't test / accepted known
   limitations**, not PASS — see [Known limitations](Known-Limitations).
 - **Scope:** reference implementation, synthetic data and unsigned portable distribution only.

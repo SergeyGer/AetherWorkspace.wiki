@@ -14,6 +14,10 @@ The reviewed execution plan is
 Execution plan: [`docs/planning/v1.5.1-ux-execution-plan.md`](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/planning/v1.5.1-ux-execution-plan.md).
 Nothing in this milestone is PASS until its tests/evidence are committed; physical/video gates remain operator-owned.
 
+**Status:** RC frozen at `e80075715288e401390434e6466e99436064625b`; automated CI + 600 portable tests
+PASS; physical Windows 11 R1 and V151 video pending. Evidence:
+[RC automated snapshot](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/v1.5.1-rc-automated.md).
+
 ## Completed milestones
 
 | Milestone | Issues | Outcome |
