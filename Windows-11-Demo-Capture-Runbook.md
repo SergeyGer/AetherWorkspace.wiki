@@ -1,7 +1,7 @@
 # Windows 11 Demo Capture Runbook
 
 Local-only production workflow used for the delivered narrated hero and future demo recaptures.
-**DeepSeek Harness runs on Hetzner Linux and cannot operate the Windows desktop, OBS or FFmpeg
+**The remote Linux engineering host cannot operate the Windows desktop, OBS or FFmpeg
 remotely.**
 
 ## Prerequisites (local laptop)

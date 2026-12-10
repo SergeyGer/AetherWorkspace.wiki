@@ -10,7 +10,7 @@ line. All claims answer to committed tests, sanitized evidence or the physical g
 | L1 | GitHub Actions Ubuntu | contracts, units/security, FDC3/DACP, headless E2E, provider mocks, blocked-egress check, deterministic evaluation baseline |
 | W1 | GitHub Actions Windows | WPF/WebView2 build, real named pipes, workflow demo, IPC benchmark, firewall egress check, FlaUI UI automation, named-pipe GUI/WebView2 E2E |
 | R1 | Physical Windows 11 laptop (interactive, unlocked) | authoritative GUI/DPI/monitor/focus evidence and the physical release gate |
-| H1 | Hetzner Linux VPS (optional) | long-running/exploratory headless runs |
+| H1 | optional Linux host | long-running/exploratory headless runs |
 
 The laptop is never a GitHub self-hosted runner. Only a reviewed full 40-hex SHA is executed locally;
 locked/asleep sessions are `SKIPPED`, never forced. GitHub CI remains the mandatory gate.
