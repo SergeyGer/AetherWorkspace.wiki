@@ -56,3 +56,6 @@ conformance, PII or performance guarantees. Detailed status and evidence live he
   sanitized `INTERNAL` cloud routing is explicitly rejected (`ADR-011`).
 - No network listener and no telemetry egress by default; diagnostics export is local and sanitized.
 - FDC3 support is a declared bounded subset (`ADR-013`), not a conformance claim.
+- Public documentation is English-only; internal Word assignment/specifications stay in the private
+  engineering repository, and private infrastructure identifiers are not published. See the
+  [public documentation policy](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/documentation-policy.md).
