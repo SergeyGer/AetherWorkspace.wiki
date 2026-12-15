@@ -29,10 +29,15 @@ conformance, PII or performance guarantees. Detailed status and evidence live he
   — hero presentation patch (previous intro/outro added to the reviewed V151 video). Functional
   release remains **v1.5.1 Workspace UX & AI Command Center**; all planned milestone Issues are
   closed.
-- **New 25-second live-LLM short (owner-approved):** [landscape 16:9](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_16x9.mp4) ·
+- **25-second live-LLM short — v1.1 final quality correction (owner-approved 2026-12-15):**
+  [landscape 16:9](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_16x9.mp4) ·
   [vertical 9:16](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_9x16.mp4) ·
-  [evidence](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-12-15-live-short25-gate.md) ·
-  [Narrated demo](Narrated-Demo). The v1.5.2 full walkthrough remains unchanged.
+  [optional captioned 16:9](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_16x9_v1.1_captioned.mp4) ·
+  [evidence](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-12-15-live-short25-v1.1-gate.md) ·
+  [Narrated demo](Narrated-Demo). Fresh live state (three selected apps HEALTHY with PIDs, legacy
+  chart STOPPED), ordered stage timeline, same-frame vertical sync bands. v1.0 is preserved under
+  `docs/assets/archive/v1.0/`; its approval does not carry forward. The v1.5.2 full walkthrough
+  remains unchanged.
 - **Implemented:** WPF shell + three independent WPF samples; independent WebView2 chart host with
   a strict typed-context bridge; deterministic Windows named-pipe workflow; durable multi-monitor
   layouts; Live Inspector and sanitized diagnostics; review-only contract studio; provider-agnostic

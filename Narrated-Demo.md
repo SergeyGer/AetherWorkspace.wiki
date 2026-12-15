@@ -8,22 +8,30 @@ A walkthrough of the reference workflow. All data is synthetic. Exact commands a
 
 ## 25-second live-LLM short (2026-12-15)
 
-A complementary 25-second live-model demo (owner-approved landscape and vertical versions). A real
-`cloud-plan` (`usedModel=true`, `openai/gpt-4o-mini`) proposes a five-step ActionPlan; the
-deterministic executor validates/authorizes it before launching Watchlist, Risk and the independent
-WebView2 chart. The three apps then synchronize VEGA → ORIN through local IPC, with the Processes
-view showing named-pipe transport, trace, planner/model, result and process IDs. A repeat live run
-reuses the same three PIDs (no duplicates).
+A complementary 25-second live-model demo, corrected to **v1.1** and approved by the owner for
+landscape, vertical, thumbnails, EN.srt and an optional captioned 16:9 export on 2026-12-15 (exact
+SHA-256 values are in the publication metadata and evidence). A real `cloud-plan`
+(`usedModel=true`, `openai/gpt-4o-mini`) proposes a five-step ActionPlan; the deterministic executor
+validates and authorizes it before launching Watchlist, Risk and the independent WebView2 chart.
+Fresh broker state shows all three selected apps HEALTHY with current PIDs (22640, 27836, 25680),
+the legacy WPF chart STOPPED, and a read-only ordered stage timeline (validation + whole-plan
+authorization before execution). The three apps synchronize VEGA → ORIN through local IPC; the
+Processes close-up shows named-pipe transport, trace, planner/model, result, current PIDs and
+historical execution PIDs. A repeat live run reuses the same PIDs.
 
 - [Landscape master (16:9, 25.0 s)](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_16x9.mp4) ·
   [Vertical Short (9:16)](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_9x16.mp4) ·
+  [optional captioned 16:9](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_16x9_v1.1_captioned.mp4) ·
   [thumbnail](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/thumbnail-16x9.png)
-- [Acceptance evidence](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-12-15-live-short25-gate.md) ·
+- [v1.1 acceptance evidence](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-12-15-live-short25-v1.1-gate.md) ·
   [publication metadata](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/demo/live-short25-publication.md) ·
-  [issue #156](https://github.com/SergeyGer/AetherWorkspace/issues/156)
-- Synthetic English voiceover, no burned captions, PUBLIC synthetic data; time edited for brevity,
-  not a benchmark. The longer v1.5.2 hero above remains the full walkthrough; Reddit/YouTube uploads
-  are owner actions using the prepared metadata.
+  [issue #165](https://github.com/SergeyGer/AetherWorkspace/issues/165) ·
+  [archived v1.0](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/archive/v1.0/README.md)
+- Synthetic English voiceover; primary masters caption-free; PUBLIC synthetic data; time edited for
+  brevity, not a benchmark. The vertical cut uses same-frame stacked Watchlist/Risk/WebView2 bands
+  for the sync; labels sit in reserved negative space. Actual-phone playback was NOT RUN; 1080p and
+  360 px-wide previews were reviewed (dense logs require full resolution). The longer v1.5.2 hero
+  remains the full walkthrough; Reddit/YouTube uploads are owner actions using the prepared metadata.
 
 ## Story
 

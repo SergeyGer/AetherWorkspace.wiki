@@ -25,6 +25,7 @@ The reviewed execution plan is
 | v1.5.1 Workspace UX & AI Command Center | AW-069…AW-076 | Command Center, application selection/lifecycle, Preferred/Strict scope, local templates, WPF+WebView2 preset, reviewed V151 hero |
 | v1.5.2 Hero presentation patch | — | Previous hero intro/outro cards and voiceover added to the reviewed V151 video; no runtime change |
 | 25-second live-LLM short | #156 | Live `cloud-plan` WebView2 short with landscape 16:9 + vertical 9:16 masters, repeat-run reuse gate, evidence and owner-approved publication metadata |
+| v1.1 final quality correction | #165 (FIX #162/#163, VID/QA #164) | Authoritative live app state + truthful provenance + real ordered stage events; v1.1 reframed short (same-frame vertical sync bands), new SHA/evidence/owner approval; v1.0 archived |
 
 ## v1.1–v1.5 outcomes
 
