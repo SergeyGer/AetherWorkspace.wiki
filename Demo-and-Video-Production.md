@@ -17,6 +17,7 @@ exactly 25.0 s with synthetic English voiceover, caption-free primaries, 0 black
 −16.0 LUFS / −1.9 dBTP and a 4 s v1.1 end card with larger project/slogan/MIT/repository URL.
 v1.0 is archived under `docs/assets/archive/v1.0/`; its approval does not carry forward.
 
+- **[Watch the 25-second live demo on YouTube](https://youtu.be/Ie9wS5eE4F0)** (owner-published)
 - [Landscape master](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_16x9.mp4) ·
   [vertical Short](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_9x16.mp4) ·
   [optional captioned 16:9](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_16x9_v1.1_captioned.mp4)
@@ -30,7 +31,8 @@ v1.0 is archived under `docs/assets/archive/v1.0/`; its approval does not carry 
 The v1.1 edit trims idle time and uses real-UI close-ups (instruction/Run, plan, recorded Timeline,
 Processes) plus same-frame stacked Watchlist/Risk/WebView2 bands in 9:16; there is no editorial
 lower-third over status. Labels are only the four approved strings in reserved negative space.
-Reddit/YouTube uploads remain owner actions.
+The owner published the 25-second demo at [https://youtu.be/Ie9wS5eE4F0](https://youtu.be/Ie9wS5eE4F0);
+remaining Reddit uploads are owner actions.
 
 ## v1.5.2 hero
 

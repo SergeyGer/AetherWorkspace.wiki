@@ -19,6 +19,7 @@ authorization before execution). The three apps synchronize VEGA → ORIN throug
 Processes close-up shows named-pipe transport, trace, planner/model, result, current PIDs and
 historical execution PIDs. A repeat live run reuses the same PIDs.
 
+- **[Watch the 25-second live demo on YouTube](https://youtu.be/Ie9wS5eE4F0)** (owner-published)
 - [Landscape master (16:9, 25.0 s)](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_16x9.mp4) ·
   [Vertical Short (9:16)](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_9x16.mp4) ·
   [optional captioned 16:9](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_16x9_v1.1_captioned.mp4) ·
@@ -31,7 +32,9 @@ historical execution PIDs. A repeat live run reuses the same PIDs.
   brevity, not a benchmark. The vertical cut uses same-frame stacked Watchlist/Risk/WebView2 bands
   for the sync; labels sit in reserved negative space. Actual-phone playback was NOT RUN; 1080p and
   360 px-wide previews were reviewed (dense logs require full resolution). The longer v1.5.2 hero
-  remains the full walkthrough; Reddit/YouTube uploads are owner actions using the prepared metadata.
+  remains the full walkthrough; the owner published the 25-second video at
+  [https://youtu.be/Ie9wS5eE4F0](https://youtu.be/Ie9wS5eE4F0) and remaining social uploads are owner
+  actions using the prepared metadata.
 
 ## Story
 

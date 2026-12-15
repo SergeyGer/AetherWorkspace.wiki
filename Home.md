@@ -25,14 +25,15 @@ conformance, PII or performance guarantees. Detailed status and evidence live he
 
 ## Current state
 
-- **Latest release:** [v1.5.2](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.5.2)
-  — hero presentation patch (previous intro/outro added to the reviewed V151 video). Functional
-  release remains **v1.5.1 Workspace UX & AI Command Center**; all planned milestone Issues are
-  closed.
+- **Latest release:** [v1.5.3](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.5.3)
+  — final quality correction: authoritative live app state, ordered stage evidence/Timeline and the
+  v1.1 25-second live-LLM demo. v1.5.2 remains the hero presentation patch and v1.5.1 the AI Command
+  Center functional release; all planned milestone Issues are closed.
 - **25-second live-LLM short — v1.1 final quality correction (owner-approved 2026-12-15):**
   [landscape 16:9](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_16x9.mp4) ·
   [vertical 9:16](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_9x16.mp4) ·
   [optional captioned 16:9](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_16x9_v1.1_captioned.mp4) ·
+  [YouTube](https://youtu.be/Ie9wS5eE4F0) ·
   [evidence](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-12-15-live-short25-v1.1-gate.md) ·
   [Narrated demo](Narrated-Demo). Fresh live state (three selected apps HEALTHY with PIDs, legacy
   chart STOPPED), ordered stage timeline, same-frame vertical sync bands. v1.0 is preserved under
