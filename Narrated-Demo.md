@@ -6,6 +6,25 @@ A walkthrough of the reference workflow. All data is synthetic. Exact commands a
 [youtu.be/gYbkSSczabY](https://youtu.be/gYbkSSczabY) (`v1.5.2` hero with previous intro/outro). The earlier v1.1 Track B narrated demo remains at
 [youtu.be/CFJJZX-QcnU](https://youtu.be/CFJJZX-QcnU).
 
+## 25-second live-LLM short (2026-12-15)
+
+A complementary 25-second live-model demo (owner-approved landscape and vertical versions). A real
+`cloud-plan` (`usedModel=true`, `openai/gpt-4o-mini`) proposes a five-step ActionPlan; the
+deterministic executor validates/authorizes it before launching Watchlist, Risk and the independent
+WebView2 chart. The three apps then synchronize VEGA → ORIN through local IPC, with the Processes
+view showing named-pipe transport, trace, planner/model, result and process IDs. A repeat live run
+reuses the same three PIDs (no duplicates).
+
+- [Landscape master (16:9, 25.0 s)](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_16x9.mp4) ·
+  [Vertical Short (9:16)](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_9x16.mp4) ·
+  [thumbnail](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/thumbnail-16x9.png)
+- [Acceptance evidence](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-12-15-live-short25-gate.md) ·
+  [publication metadata](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/demo/live-short25-publication.md) ·
+  [issue #156](https://github.com/SergeyGer/AetherWorkspace/issues/156)
+- Synthetic English voiceover, no burned captions, PUBLIC synthetic data; time edited for brevity,
+  not a benchmark. The longer v1.5.2 hero above remains the full walkthrough; Reddit/YouTube uploads
+  are owner actions using the prepared metadata.
+
 ## Story
 
 1. **Operator command.** The shell classifies the request source-first; the default workspace is

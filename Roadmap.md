@@ -24,6 +24,7 @@ The reviewed execution plan is
 | v1.5 Extensions | AW-063, AW-064 | Electron adapter NO-GO; bounded FDC3 subset kept |
 | v1.5.1 Workspace UX & AI Command Center | AW-069…AW-076 | Command Center, application selection/lifecycle, Preferred/Strict scope, local templates, WPF+WebView2 preset, reviewed V151 hero |
 | v1.5.2 Hero presentation patch | — | Previous hero intro/outro cards and voiceover added to the reviewed V151 video; no runtime change |
+| 25-second live-LLM short | #156 | Live `cloud-plan` WebView2 short with landscape 16:9 + vertical 9:16 masters, repeat-run reuse gate, evidence and owner-approved publication metadata |
 
 ## v1.1–v1.5 outcomes
 
@@ -38,6 +39,9 @@ The reviewed execution plan is
   the latent policy branch is hard-disabled and the token vault is local-only.
 - **v1.5:** ADR-012 Electron adapter **NO-GO** (measured footprint; existing WebView2 evidence
   sufficient) and ADR-013 keeps the bounded FDC3 subset with an explicit rejected-surface matrix.
+- **Follow-up 25 s short (#156):** live model proposal targeting `sample.chart.webview2` under
+  Strict scope, dual-aspect masters, synthetic voiceover, EN.srt, sanitized manifest and an
+  owner-approved two-version publication gate; the v1.5.2 walkthrough remains the long demo.
 
 ## Release history
 

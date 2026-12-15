@@ -1,8 +1,30 @@
 # Demo & Video Production
 
-The published demo is produced locally on the physical Windows 11 reference laptop. The remote
-Linux engineering plane authors code, tests, scripts and Issue/Wiki updates but has no desktop or
-screen-capture access.
+The published demos are produced on the physical Windows 11 reference desktop. The Linux
+engineering plane authors code, tests, scripts and Issue/Wiki updates and builds the final media from
+the local raw capture; the live GUI run and OBS capture happen in an unlocked interactive Windows
+session. Raw recordings and credentials stay local and are never committed.
+
+## 25-second live-LLM short (2026-12-15)
+
+The approved short demonstrates the live-model trust boundary: one typed instruction → a real
+`cloud-plan` (`usedModel=true`, `openai/gpt-4o-mini`) → deterministic validation/authorization →
+Watchlist, Risk and the independent WebView2 chart synchronizing VEGA→ORIN, with trace/PIDs in the
+Processes view. A repeat live run verifies the same three PIDs are reused. Both masters are exactly
+25.0 s with synthetic English voiceover, no burned captions, 0 black intervals, −16 LUFS and an end
+card with project/slogan/MIT/repository URL.
+
+- [Landscape master](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_16x9.mp4) ·
+  [vertical Short](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_9x16.mp4)
+- [Acceptance evidence and AC matrix](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-12-15-live-short25-gate.md)
+- [Publication metadata and owner approval](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/demo/live-short25-publication.md)
+- [Operator capture runbook](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/demo/live-short25-runbook.md) ·
+  [narration script](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/demo/narration-script-25s.md)
+- [LiveShort25 builder](https://github.com/SergeyGer/AetherWorkspace/blob/main/tools/demo/build_short_video.py) ·
+  [timeline](https://github.com/SergeyGer/AetherWorkspace/blob/main/tools/demo/short25-timeline.json)
+
+The 25 s edit trims idle time and uses editorial lower-thirds for the opening 6 s; the plan preview,
+Processes trace and app frames are unobstructed. Reddit/YouTube uploads remain owner actions.
 
 ## v1.5.2 hero
 

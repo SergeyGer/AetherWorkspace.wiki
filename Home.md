@@ -27,8 +27,12 @@ conformance, PII or performance guarantees. Detailed status and evidence live he
 
 - **Latest release:** [v1.5.2](https://github.com/SergeyGer/AetherWorkspace/releases/tag/v1.5.2)
   — hero presentation patch (previous intro/outro added to the reviewed V151 video). Functional
-  release remains **v1.5.1 Workspace UX & AI Command Center**; all planned GitHub Issues and
-  milestones are closed.
+  release remains **v1.5.1 Workspace UX & AI Command Center**; all planned milestone Issues are
+  closed.
+- **New 25-second live-LLM short (owner-approved):** [landscape 16:9](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_16x9.mp4) ·
+  [vertical 9:16](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/assets/AetherWorkspace_Demo_25s_9x16.mp4) ·
+  [evidence](https://github.com/SergeyGer/AetherWorkspace/blob/main/docs/testing/evidence/2026-12-15-live-short25-gate.md) ·
+  [Narrated demo](Narrated-Demo). The v1.5.2 full walkthrough remains unchanged.
 - **Implemented:** WPF shell + three independent WPF samples; independent WebView2 chart host with
   a strict typed-context bridge; deterministic Windows named-pipe workflow; durable multi-monitor
   layouts; Live Inspector and sanitized diagnostics; review-only contract studio; provider-agnostic
